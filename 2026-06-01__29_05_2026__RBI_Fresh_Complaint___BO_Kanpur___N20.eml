@@ -1,0 +1,283 @@
+Delivered-To: shikharchandra2006@gmail.com
+Received: by 2002:a05:640c:708:b0:26a:7fe0:ce5b with SMTP id r8csp2132833eip;
+        Mon, 1 Jun 2026 05:32:56 -0700 (PDT)
+X-Received: by 2002:a05:6a20:ad98:b0:3a2:e0d3:37d2 with SMTP id adf61e73a8af0-3b427f97d94mr11722753637.35.1780317176491;
+        Mon, 01 Jun 2026 05:32:56 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1780317176; cv=none;
+        d=google.com; s=arc-20240605;
+        b=AXmSXN6yPnXw8cI4Tc5sI5VUp375xbWc/YNO3OMD3Qk2XyuTt3nsFhffFDj2kJLwVv
+         YMwQY9k+AzNrEORmjywMDfonSogTMYsOn97+vVpBJVu4cY3YdloGclvNFZYDkRDIFokV
+         6dM5boLeDNdofUhGzhdT9uBNiidFjLVzmGPEdVqRXZ/3XqHGScQYXqCC59/Y5SLRmq8F
+         X5RAdyQYN3WR3Z8YGCB2QmOeubREFu+HnASGVXFzlYanOYYqbCCleKzjUkK83A3VjnQC
+         OxzuWQUGjNeAdZws768ufpx0O+k3sWW0AbP+/DmoypwnycWXNzejOt12w7D884xv1W2j
+         dDwA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:list-unsubscribe-post:list-unsubscribe:message-id
+         :mime-version:subject:date:reply-to:to:from:dkim-signature
+         :dkim-signature;
+        bh=f2hVzHIdNWYbgVccWf7/+D1u1wxhQ3/8jbNsPU5M2Lw=;
+        fh=DYg6fZbHNvn/sAKIfYjMwLUt3+pGqo/gD2rQ5gkaA1o=;
+        b=Bf/XygMQuZ64KYHe8CWVKJjxU6YA1Bgyq7Rmj3aYR2dntG3q40Yqd+HlVt/PmSdI8q
+         +ESkXJLbG67rTRHu5efFBOch4Cui+P/VaWSM3Z3MZgbiPIkVccC5ArQye7g5IOYaDWGX
+         gWYrLvo2sYEKedbzSGaErF6Q1a6vmv2Bs1KAOez8FezBvM5exhhGUDd9Xwaw99OyZX5c
+         ldXj6D0xnSPzUACHN09i5uFBsroTJHaMlp+1eRDxxA+iFRBQqLaHIkRSZWL7u9utvxnn
+         Gtbz932EGupM9NEy4rNNaNE1MlS/jBwTavmo1rEg8gJNqBp1L81pxE1W+tPQfHqvzSey
+         D2ng==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@axis.bank.in header.s=nc2048 header.b=r3pMYg7k;
+       dkim=pass header.i=@env.etransmail.com header.s=fnc header.b=oGilhupB;
+       spf=pass (google.com: domain of 17802531755815364-8524-1-gmail.com@delivery.axis.bank.in designates 175.158.74.92 as permitted sender) smtp.mailfrom=17802531755815364-8524-1-gmail.com@delivery.axis.bank.in;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=axis.bank.in
+Return-Path: <17802531755815364-8524-1-gmail.com@delivery.axis.bank.in>
+Received: from mail-74-92-dc.etransmail.com (mail-74-92-dc.etransmail.com. [175.158.74.92])
+        by mx.google.com with ESMTPS id 41be03b00d2f7-c857720bccbsi16852282a12.9.2026.06.01.05.32.56
+        for <shikharchandra2006@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Mon, 01 Jun 2026 05:32:56 -0700 (PDT)
+Received-SPF: pass (google.com: domain of 17802531755815364-8524-1-gmail.com@delivery.axis.bank.in designates 175.158.74.92 as permitted sender) client-ip=175.158.74.92;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@axis.bank.in header.s=nc2048 header.b=r3pMYg7k;
+       dkim=pass header.i=@env.etransmail.com header.s=fnc header.b=oGilhupB;
+       spf=pass (google.com: domain of 17802531755815364-8524-1-gmail.com@delivery.axis.bank.in designates 175.158.74.92 as permitted sender) smtp.mailfrom=17802531755815364-8524-1-gmail.com@delivery.axis.bank.in;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=axis.bank.in
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=axis.bank.in; s=nc2048;
+	h=feedback-id:list-unsubscribe-post:list-unsubscribe:message-id:content-type:
+	 mime-version:subject:reply-to:to:from:from:to:subject;
+	bh=f2hVzHIdNWYbgVccWf7/+D1u1wxhQ3/8jbNsPU5M2Lw=;
+	b=r3pMYg7kqvTc/oXsjjB/IC2850UMA7BSYo91DTsQDP4KzAKc/WwzXi8WJVNDGU7f3nzzHgMjnAVb7
+	 DpfCGLHZiW1ctjwNyZ0VOmn/30XqrB4UtU+e8aBjV74Fqg3dzrfHvrCpbPQtlQdpv776ojXKAJIk8f
+	 pmtCAeg18ImvbDz+UiZ14Tts1rejYfkD8/vEzchmcPE50hE8rVPfH/cA3I6E2fQ/DgoyrmTdSubN+G
+	 u83sVxg22mJCoYvHeKIwTa9Thgw2tM991cTwJOYrEzL5FdZLesrD4pVebGix8ibh1JhDnVbOB/IpFN
+	 M/Ysz2jCrtBNheMzA2Ww+Med1kuKxRg==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=env.etransmail.com; s=fnc;
+	h=feedback-id:list-unsubscribe-post:list-unsubscribe:message-id:content-type:
+	 mime-version:subject:reply-to:to:from:from:to:subject;
+	bh=f2hVzHIdNWYbgVccWf7/+D1u1wxhQ3/8jbNsPU5M2Lw=;
+	b=oGilhupBJH62Zs0mtv8JRr1KiNgOCpx4dssvFIUzW0gLRLr941ADiE1TaZgaCjJdQy+f6Egtm/iV5
+	 k7XWIzqeHN+6XVQOauHpk6aqW4W7v1YBs4gbOBnqk2RIyuvBr4qnlIl04z0QccVkpTiw3Fuqk9XOuu
+	 /bBMtB4UpVAh0Px0=
+From: "PNO" <pno@axis.bank.in>
+To: "SHIKHARCHANDRA2006@GMAIL.COM" <SHIKHARCHANDRA2006@GMAIL.COM>
+Reply-To: pno@axis.bank.in
+Date: Mon, 01 Jun 2026 18:02:55 +0530
+Subject: (29-05-2026) RBI Fresh Complaint - BO Kanpur / N202627011012193
+ / Shikhar Chandra
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+	boundary="_=aspNetEmail=_189fd3fb11b147fabe4abd20778a49b9"
+Message-ID: <VBINCRMNXPRAP3a2fd86b251dd4f88b49aeabfc81df27f@VBINCRMNXPRAP3>
+X-InjTime: 1780317174
+List-Unsubscribe: <https://unsub-api.netcorecloud.net/YHNMJN?id=8524=bBpWUlRbUVQEHxUTFxIRFUJGEUZGQRJFFxVGEhYYFxAZRkZCRENERhBDFRMXEhEVQlZNFQ4IWQ1WRwVaV1ZTQlhUVlJSIwMLUQpZHVRdXElTUQlWVFQBVAAAUwoHDQQGDRoOFhATF1wfTEBdREdTGAMWWEgIBEYGWEcDUVpXQlQXCAMWSzosKH0pewxeVk1DUQ==>, <mailto:17802531755815364-8524-fncunsub@usub.etransmail.com?subject=Unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: ODUyNDoyMDI2MDYwMV8xODo=:pepipostE
+X-FNCID: 8524-17802531755815364-0
+X-Mta-Source: axisbank_8524
+X-Traffic-Type: 8524-2
+X-Mailer: NetcoreCloud Mailer
+
+--_=aspNetEmail=_189fd3fb11b147fabe4abd20778a49b9
+Content-Type: text/plain;
+	charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Mr=2EShikhar Chandra ,=0D=0A=0D=0AGreetings from Axis Bank=21=0D=0A=0D=
+=0AThis is with reference to your complaint raised at The Office of Banki=
+ng Ombudsman in relation to the auto top-up loan application and the issu=
+es highlighted by you=2E=0D=0A=0D=0A =0D=0A=0D=0AThe reference number for=
+ the interaction is N202627011012193  and 260529307085 with the bank=2E=0D=
+=0A=0D=0A =0D=0A=0D=0AWe sincerely regret the inconvenience caused and un=
+derstand your concern in this matter=2E=0D=0A=0D=0A =0D=0A=0D=0AAt the ou=
+tset, we wish to inform you that basis the details available with us, we =
+are currently unable to trace any auto top-up loan application in our sys=
+tem mapped to your loan account ending in 7200=2E In the absence of a val=
+id application ID or reference number, we are unable to investigate the m=
+atter or verify the interactions and terms communicated to you=2E=0D=0A=0D=
+=0A =0D=0A=0D=0AWe request you to kindly share the application ID, lead r=
+eference number, or any supporting communication received from the Bank (=
+such as email confirmation, quotation details, or SMS) to enable us to re=
+view the case thoroughly=2E=0D=0A=0D=0A =0D=0A=0D=0APlease be assured tha=
+t Axis Bank follows a strict policy of transparency and regulatory compli=
+ance=2E Products such as insurance are not mandatory for availing loans, =
+and any deviation from this policy is taken seriously=2E Similarly, all c=
+harges including processing fees are governed by approved guidelines and =
+are communicated transparently through official channels=2E Unauthorized =
+practices, if any, are investigated and addressed appropriately=2E=0D=0A=0D=
+=0A =0D=0A=0D=0AWe assure you that upon receipt of the requested details,=
+ we will conduct a detailed review of your concerns, including the issues=
+ related to alleged cross-selling, processing fee changes, and CIBIL inqu=
+iries, and provide you with a suitable resolution at the earliest=2E=0D=0A=
+=0D=0A =0D=0A=0D=0AWe request your cooperation in sharing the required in=
+formation to assist us in resolving your complaint=2E=0D=0A=0D=0A =0D=0A=0D=
+=0AWe thank you for banking with us and look forward to your continued pa=
+tronage=2E=0D=0A=0D=0A Note: - Interactions are tracked via the Service R=
+equest number=2E We request you not to change the subject line in future =
+correspondence=2E=0D=0A=0D=0A We assure you the best of our services=2E=0D=
+=0A=0D=0A You can check the status of your Service Request 24x7 instantly=
+ at https://sparsh=2Eaxis=2Ebank=2Ein/myrequests/form-login=0D=0A=0D=0A=0D=
+=0A=0D=0A=0D=0AWarm Regards,=0D=0A Sangeeta Gantait(Regulatory Desk)=0D=0A=
+ Team Axis Bank=0D=0A Dil Se Open=0D=0A=0D=0A Axis Bank will not ask for =
+your CVV, OTP, PIN, Card Number, Passwords, etc=2E Do not share these det=
+ails with anyone=2E=0D=0A=0D=0A Report any financial or cyber related cri=
+mes immediately to Ministry of Home Affairs (MHA) =E2=80=93 National Cybe=
+r Crime Reporting Portal via their toll-free helpline number =E2=80=98193=
+0=E2=80=99 or website =E2=80=93 https://cybercrime=2Egov=2Ein/=0D=0A=0D=0A=
+=0D=0A=0D=0AFor Axis Support, you can visit the link=0D=0Ahttps://applica=
+tion=2Eaxisbank=2Eco=2Ein/webforms/axis-support/index=2Easpx
+
+--_=aspNetEmail=_189fd3fb11b147fabe4abd20778a49b9
+Content-Type: text/html;
+	charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<style type=3D"text/css">body, p, table, td, table td, span, th, table th, =
+a, a:link, a:visited, a:hover, div, span, li, ul, ul li, label, input{	font=
+-weight: normal;	font-size: 12px;	font-family: Verdana, Arial, Helvetica, s=
+ans-serif;	}</style><p><span style=3D"font-size:10px"><span style=3D"font-f=
+amily:Arial,Helvetica,sans-serif"><span style=3D"color:#424242">Dear Mr.Shi=
+khar Chandra ,</span><br />=0A=
+<br />=0A=
+<span style=3D"color:#424242">Greetings from Axis Bank!</span><br />=0A=
+<br />=0A=
+<span style=3D"color:#424242">This is with reference to your complaint rais=
+ed at The Office of Banking Ombudsman in relation to the auto top-up loan a=
+pplication and the issues highlighted by you.</span></span></span></p>=0A=
+=0A=
+<p>&nbsp;</p>=0A=
+=0A=
+<p><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetic=
+a,sans-serif"><span style=3D"color:#424242">The reference number for the in=
+teraction is N202627011012193&nbsp; and 260529307085 with the bank.</span><=
+/span></span></p>=0A=
+=0A=
+<p>&nbsp;</p>=0A=
+=0A=
+<p><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetic=
+a,sans-serif"><span style=3D"color:#424242">We sincerely regret the inconve=
+nience caused and understand your concern in this matter.</span></span></sp=
+an></p>=0A=
+=0A=
+<p>&nbsp;</p>=0A=
+=0A=
+<p><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetic=
+a,sans-serif"><span style=3D"color:#424242">At the outset, we wish to infor=
+m you that basis the details available with us, we are currently unable to =
+trace any auto top-up loan application in our system mapped to your loan ac=
+count ending in 7200. In the absence of a valid application ID or reference=
+ number, we are unable to investigate the matter or verify the interactions=
+ and terms communicated to you.</span></span></span></p>=0A=
+=0A=
+<p>&nbsp;</p>=0A=
+=0A=
+<p><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetic=
+a,sans-serif"><span style=3D"color:#424242">We request you to kindly share =
+the application ID, lead reference number, or any supporting communication =
+received from the Bank (such as email confirmation, quotation details, or S=
+MS) to enable us to review the case thoroughly.</span></span></span></p>=0A=
+=0A=
+<p>&nbsp;</p>=0A=
+=0A=
+<p><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetic=
+a,sans-serif"><span style=3D"color:#424242">Please be assured that Axis Ban=
+k follows a strict policy of transparency and regulatory compliance. Produc=
+ts such as insurance are not mandatory for availing loans, and any deviatio=
+n from this policy is taken seriously. Similarly, all charges including pro=
+cessing fees are governed by approved guidelines and are communicated trans=
+parently through official channels. Unauthorized practices, if any, are inv=
+estigated and addressed appropriately.</span></span></span></p>=0A=
+=0A=
+<p>&nbsp;</p>=0A=
+=0A=
+<p><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetic=
+a,sans-serif"><span style=3D"color:#424242">We assure you that upon receipt=
+ of the requested details, we will conduct a detailed review of your concer=
+ns, including the issues related to alleged cross-selling, processing fee c=
+hanges, and CIBIL inquiries, and provide you with a suitable resolution at =
+the earliest.</span></span></span></p>=0A=
+=0A=
+<p>&nbsp;</p>=0A=
+=0A=
+<p><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetic=
+a,sans-serif"><span style=3D"color:#424242">We request your cooperation in =
+sharing the required information to assist us in resolving your complaint.<=
+/span></span></span></p>=0A=
+=0A=
+<p>&nbsp;</p>=0A=
+=0A=
+<p><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetic=
+a,sans-serif"><span style=3D"color:#424242">We thank you for banking with u=
+s and look forward to your continued patronage.<br />=0A=
+<br />=0A=
+Note: - Interactions are tracked via the Service Request number. We request=
+ you not to change the subject line in future correspondence.<br />=0A=
+<br />=0A=
+We assure you the best of our services.<br />=0A=
+<br />=0A=
+You can check the status of your Service Request 24x7 instantly at </span><=
+a href=3D"http://delivery.axis.bank.in/VBSDWLFIO?id=3D8524=3DehpWUlRbUVQEH1=
+cKDgQHBlBeV18AVlBVDwIAUVcMAQYABQVbXVJVBQFVBFJVAAZXV1dNFQ4IWQ1WRwVaV1ZTQlhUV=
+lJSIwMLUQpZHVRdXElTUQlWVFQBVAAAUwoHDQQGDRoOFhATXkkfB1BfXkRURxtIUB4PEhwHVlsN=
+HF9WGGZ7NSI1KCUtKQ8KUU9BAQ=3D=3D&fl=3DURISEhdZS0lZDVEDBhxCVAQDXQ8ICkFLR0cJR=
+lNbQ1lWCEgNERcICV8IG1BYXx4=3D&ext=3DdXJsPWh0dHBzJTNBJTJGJTJGc3BhcnNoLmF4aXM=
+uYmFuay5pbiUyRm15cmVxdWVzdHMlMkZmb3JtLWxvZ2luJmFtcDtkYXRhPTA1JTdDMDIlN0NTYW=
+5nZWV0YS5HYW50YWl0JTQwYXhpc2JhbmsuY29tJTdDY2E2M2ZmOGY3MGNkNGExMzY2M2EwOGRlN=
+Dg2MzMzNDklN0MyZDUzOGU2NDM2Yzc0MWJjOGI3ZDRkODA0OTU2ZTk1NyU3QzAlN0MwJTdDNjM5=
+MDI3Nzg4MDc0MDkyMzQ5JTdDVW5rbm93biU3Q1RXRnBiR1pzYjNkOGV5SkZiWEIwZVUxaGNHa2l=
+PblJ5ZFdVc0lsWWlPaUl3TGpBdU1EQXdNQ0lzSWxBaU9pSlhhVzR6TWlJc0lrRk9Jam9pVFdGcG=
+JDSXNJbGRVSWpveWZRJTNEJTNEJTdDMCU3QyU3QyU3QyZhbXA7c2RhdGE9VE9iOFkySWp4JTJGa=
+2c5cWprZ1piRGhaNUlVSmM3JTJGektvazBmVnFST1ROTEElM0QmYW1wO3Jlc2VydmVkPTA=3D" =
+target=3D"_blank"><span style=3D"color:#000080"><u>https://sparsh.axis.bank=
+.in/myrequests/form-login</u></span></a><span style=3D"color:#424242"> </sp=
+an></span></span></p>=0A=
+=0A=
+<p><br />=0A=
+<br />=0A=
+<br />=0A=
+<span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,s=
+ans-serif"><span style=3D"color:#424242">Warm Regards,<br />=0A=
+Sangeeta Gantait(Regulatory Desk)<br />=0A=
+Team Axis Bank<br />=0A=
+Dil Se Open<br />=0A=
+<br />=0A=
+Axis Bank will not ask for your CVV, OTP, PIN, Card Number, Passwords, etc.=
+ Do not share these details with anyone.<br />=0A=
+<br />=0A=
+Report any financial or cyber related crimes immediately to Ministry of Hom=
+e Affairs (MHA) &ndash; National Cyber Crime Reporting Portal via their tol=
+l-free helpline number &lsquo;1930&rsquo; or website &ndash; </span><a href=
+=3D"http://delivery.axis.bank.in/VBSDWLFIO?id=3D8524=3DehpWUlRbUVQEHwIAVgoI=
+BFZQU15QUAEDUgBWBVdcDwQLA1NQAQEFA1ZXBAZWC1BWA1VNFQ4IWQ1WRwVaV1ZTQlhUVlJSIwM=
+LUQpZHVRdXElTUQlWVFQBVAAAUwoHDQQGDRoOFhATXkkfB1BfXkRURxtIUB4PEhwHVlsNHF9WGG=
+Z7NSI1KCUtKQ8KUU9BAQ=3D=3D&fl=3DURISEhdZS0lTGldWRVFDXA8DHwEJFxwMWRo=3D"><sp=
+an style=3D"color:#000080"><u>https://cybercrime.gov.in/</u></span></a></sp=
+an></span></p>=0A=
+=0A=
+<p><br />=0A=
+<br />=0A=
+<span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,s=
+ans-serif"><span style=3D"color:#424242">For Axis Support, you can visit th=
+e link</span><br />=0A=
+<a href=3D"http://delivery.axis.bank.in/VBSDWLFIO?id=3D8524=3DehpWUlRbUVQEH=
+wZSBwZUA1dXBlAAWQNXUlNUBg5eBlMMU1RTAlBUUVJUBgIOBgBUU1VNFQ4IWQ1WRwVaV1ZTQlhU=
+VlJSIwMLUQpZHVRdXElTUQlWVFQBVAAAUwoHDQQGDRoOFhATXkkfB1BfXkRURxtIUB4PEhwHVls=
+NHF9WGGZ7NSI1KCUtKQ8KUU9BAQ=3D=3D&fl=3DURISEhdZS0lRE0VfXlFQQQsJX0gHGVsWVVQI=
+WRhbWB5QCEkVAQECCUIORhxWSlhGTxVEFhYOQBEYXAhWU0AZUUoWHg=3D=3D"><span style=
+=3D"color:#000080"><u>https://application.axisbank.co.in/webforms/axis-supp=
+ort/index.aspx</u></span></a></span></span></p>=0A=
+=0A=
+<p>&nbsp;</p>=0A=
+=0A=
+Click <a href=3D"http://delivery.axis.bank.in/VBSDWLFIO?id=3D8524=3DbBpWUlR=
+bUVQEHxUTFxIRFUJGEUZGQRJFFxVGEhYYFxAZRkZCRENERhBDFRMXEhEVQlZNFQ4IWQ1WRwVaV1=
+ZTQlhUVlJSIwMLUQpZHVRdXElTUQlWVFQBVAAAUwoHDQQGDRoOFhATXkkfB1BfXkRURxtIUB4PE=
+hwHVlsNHF9WGGZ7NSI1KCUtKQ8KUU9BAQ=3D=3D">here</a> to unsubscribe<img src=3D=
+'http://delivery.axis.bank.in/VBSDWLFIO?id=3D8524=3DdhpWUlRbUVQEHxUTFxIRFUJ=
+GEUZGQRJFFxVGEhYYFxAZRkZCRENERhBDFRMXEhEVQlZNFQ4IWQ1WRwVaV1ZTQlhUVlJSIwMLUQ=
+pZHVRdXElTUQlWVFQBVAAAUwoHDQQGDRoOFhATXkkfB1BfXkRURxtIUB4PEhwHVlsNHF9WGGZ7N=
+SI1KCUtKQ8KUU9BAQ=3D=3D' />=
+
+
+--_=aspNetEmail=_189fd3fb11b147fabe4abd20778a49b9--
+

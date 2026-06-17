@@ -1,0 +1,1284 @@
+Delivered-To: shikharchandra2006@gmail.com
+Received: by 2002:a98:c04d:0:b0:26a:7fe0:ce5b with SMTP id m13csp990965eic;
+        Mon, 25 May 2026 02:56:17 -0700 (PDT)
+X-Received: by 2002:a05:6a21:594:b0:3b3:1ee3:2796 with SMTP id adf61e73a8af0-3b328caba50mr13627132637.1.1779702977398;
+        Mon, 25 May 2026 02:56:17 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1779702977; cv=none;
+        d=google.com; s=arc-20240605;
+        b=afWqpJTmqm62TIZ6/4YAK4urkLbBpuiX5mSe+QXbb/il9qF038hJN+BsI8ozktqAJX
+         N3QSv+gSgyiN2y6uoUsYM01/FpOQ/jR1zCTfJXEhNHT7Qkq9rhc2TyYP1udG1z7Nwswy
+         zZOgEBl7fKNScc1qiLmYgqE3ld1E21TS9G5y5TMCQn8JQHMjO4t1oLTUGko8y5UI9kSF
+         BvoR+dNxU0mRj8RavoxEG3duKSXgRwf962JS5N9a5fmCIpXqQW2v7FJGnkEZNBfwiieK
+         jEQxr12Lts7UobbUdB9VmS3Lxtf+jn0cdhSFm1F2NFq7Y+IVxVt1glWphj2iWR1oRSt2
+         rxJA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:list-unsubscribe-post:list-unsubscribe:message-id
+         :mime-version:subject:date:reply-to:to:from:dkim-signature
+         :dkim-signature;
+        bh=2CKLQ6UWlw3m3Vd1MHyf9P7QMzGj+whVgQyDwzbNGyk=;
+        fh=/b0VG+HafmZ2a7gk71jdO9qV75bh3xNRd6eoxVZhViQ=;
+        b=E3BAy3fZGqlSK4efzabTLv1C79haflNgN1+Ytv0H0oERNI/1IYKXg+vaHPol3wXz5u
+         ETvbgWGwfBs16UC21xu7k4Qkffke5h+FXzJ6FPhUlYGFi0bzUrq2o8SmBIamishnkc9P
+         /jMQkrJ1oxqmQ78RWZmRM0K8tAP/5d9a5wezqcuXcXQy+SXRY0n5fU8107cBo9vdy9Yo
+         +dhaG3nSrZF53kY3xqp+riSVZs7OXclZ/fgefOL0dcXni8CGzf27LDVWLZNwRLNIjc0D
+         hAVOVruREtyaTstAt0Hp9yxBSdrtkzNkqjA2MO/x2KNzOR6Bihvf135KAscK3dC/UpZW
+         /ZNw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@axis.bank.in header.s=nc2048 header.b=O9KmNoV8;
+       dkim=pass header.i=@env.etransmail.com header.s=fnc header.b=WYcUBxhn;
+       spf=pass (google.com: domain of 17796501632623737-8524-1-gmail.com@delivery.axis.bank.in designates 175.158.74.95 as permitted sender) smtp.mailfrom=17796501632623737-8524-1-gmail.com@delivery.axis.bank.in;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=axis.bank.in
+Return-Path: <17796501632623737-8524-1-gmail.com@delivery.axis.bank.in>
+Received: from mail-74-95-dc.etransmail.com (mail-74-95-dc.etransmail.com. [175.158.74.95])
+        by mx.google.com with ESMTPS id 41be03b00d2f7-c85205c8f17si16156697a12.245.2026.05.25.02.56.16
+        for <shikharchandra2006@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Mon, 25 May 2026 02:56:17 -0700 (PDT)
+Received-SPF: pass (google.com: domain of 17796501632623737-8524-1-gmail.com@delivery.axis.bank.in designates 175.158.74.95 as permitted sender) client-ip=175.158.74.95;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@axis.bank.in header.s=nc2048 header.b=O9KmNoV8;
+       dkim=pass header.i=@env.etransmail.com header.s=fnc header.b=WYcUBxhn;
+       spf=pass (google.com: domain of 17796501632623737-8524-1-gmail.com@delivery.axis.bank.in designates 175.158.74.95 as permitted sender) smtp.mailfrom=17796501632623737-8524-1-gmail.com@delivery.axis.bank.in;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=axis.bank.in
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=axis.bank.in; s=nc2048;
+	h=feedback-id:list-unsubscribe-post:list-unsubscribe:message-id:content-type:
+	 mime-version:subject:reply-to:to:from:from:to:subject;
+	bh=2CKLQ6UWlw3m3Vd1MHyf9P7QMzGj+whVgQyDwzbNGyk=;
+	b=O9KmNoV8RDKZLR8SYf5IOj+20P40BdZtcIDEuVLBCMi4cG5fpDHO2ix6m1OTwQA6qr2ADNyhkzOph
+	 Hv1LaBTTOMNpdAQ5eBXw+VQdKpUGne2DBU/+8ORkc6GgRl4CEkSQQXQo2g0YGj9XZe0+ggoMTaqRTI
+	 OTooIveYY64UA2iGxkGWE6iXwmCY9raOzwZavvhIPpM/npjsGD8M9WUkLf9c3NKm6g8LEubwgvaSly
+	 ZsMyJEoULSiAZR2xbi38IsqaVDfbMLUKtZlmPfA3UrYxxRMuEBhFaZUrJGv7ESvCOJnnGBxi6NgEuj
+	 KwNsiGSvxwS/x6EZJnivcul991k+6bQ==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=env.etransmail.com; s=fnc;
+	h=feedback-id:list-unsubscribe-post:list-unsubscribe:message-id:content-type:
+	 mime-version:subject:reply-to:to:from:from:to:subject;
+	bh=2CKLQ6UWlw3m3Vd1MHyf9P7QMzGj+whVgQyDwzbNGyk=;
+	b=WYcUBxhntc07OJeZ/6sIaiDXNYSM+IQOqqAqRCpYY6Au0ogc5jEvU0309UqPmvXtbYRNhCUGlSj0r
+	 cs/3Yz6X7nkEQpd2GJJUkpblBfM3mTvcxFfuiuUX7bbS/FpjCeurK9GLtGzoaHjBdXosC+i5IEBTVg
+	 XUfh7XpJjd+Refrc=
+From: "PNO" <pno@axis.bank.in>
+To: "shikharchandra2006@gmail.com" <shikharchandra2006@gmail.com>
+Reply-To: pno@axis.bank.in
+Date: Mon, 25 May 2026 15:26:16 +0530
+Subject: Re: Urgent: Formal Complaint Against Unethical Practices,
+ Forced Insurance, Processing Fee Manipulation, and Request for
+ Account/Locker Closure.   (CaseId : 260523995226)
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+	boundary="_=aspNetEmail=_3dfcc589d0904690b5365af699141f13"
+Message-ID: <VBINCRMNXPRAP1c21743a4c0c04d1d8099a3fdb1b0b6c6@VBINCRMNXPRAP1>
+X-InjTime: 1779702975
+List-Unsubscribe: <https://unsub-api.netcorecloud.net/YHNMJN?id=8524=bBpWUlRbUVQEHxUTFxIRFUJGEUZGQRJFFxVGEhYYFxAZRkZCRENERhBDFRMXEhEVQlZNFQ4IWQ1WRwVaV1ZTQlhUVlJSIwMLUQpZHVRdXElTUQZfUFQCVAEGVAQECwADDhoOFhATF1wfTEBdREdTGAMWWEgIBEYGWEcDUVpXQlQXCAMWSzosKH0pewxeVk1DUQ==>, <mailto:17796501632623737-8524-fncunsub@usub.etransmail.com?subject=Unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: ODUyNDoyMDI2MDUyNV8xNTo=:pepipostE
+X-FNCID: 8524-17796501632623737-0
+X-Mta-Source: axisbank_8524
+X-Traffic-Type: 8524-2
+X-Mailer: NetcoreCloud Mailer
+
+--_=aspNetEmail=_3dfcc589d0904690b5365af699141f13
+Content-Type: text/plain;
+	charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Mr=2E Chandra,=0D=0A=0D=0A Thank you for writing to Axis Bank=2E =0D=
+=0A=0D=0A We acknowledge your email dated 23-05-2026 in relation to conce=
+rns raised on the auto loan top-up offer=2E=0D=0A=0D=0A The reference num=
+ber for the interaction no is 260523995226=2E=0D=0A=0D=0A We wish to info=
+rm you that we are actively working on the concern raised by you and requ=
+est you to allow us some more time to provide appropriate assistance/ res=
+olution=2E =0D=0A=0D=0A We will respond to you within 3 working days (exc=
+luding weekends and bank holidays)=2E We thank you for banking with us an=
+d look forward to your continued patronage=2E =0D=0A=0D=0A Note: - Intera=
+ctions are tracked via the Service Request number=2E We request you not t=
+o change the subject line in future correspondence=2E =0D=0A=0D=0A We ass=
+ure you the best of our services=2E =0D=0A=0D=0A You can check the status=
+ of your Service Request 24x7 instantly at https://sparsh=2Eaxis=2Ebank=2E=
+in/myrequests/form-login =0D=0A=0D=0A Warm Regards,=0D=0A Pooja Kamble =E2=
+=80=93 (PNO Desk)=0D=0A Team Axis Bank=0D=0A Dil Se Open =0D=0A=0D=0A Axi=
+s Bank will not ask for your CVV, OTP, PIN, Card Number, Passwords, etc=2E=
+ Do not share these details with anyone=2E Report any financial or cyber =
+related crimes immediately to Ministry of Home Affairs (MHA) =E2=80=93 Na=
+tional Cyber Crime Reporting Portal via their toll-free helpline number =E2=
+=80=981930=E2=80=99 or website =E2=80=93https://cybercrime=2Egov=2Ein=0D=0A=
+=0D=0A --------------Original Message--------------=0D=0A=0D=0AFrom: shik=
+harchandra2006=40gmail=2Ecom=0D=0A Sent On: 23-05-2026 18:36:19=0D=0A To:=
+ Pno=40axis=2Ebank=2Ein=0D=0A Subject: Re: Urgent: Formal Complaint Again=
+st Unethical Practices, Forced Insurance, Processing Fee Manipulation, an=
+d Request for Account/Locker Closure=2E (CaseId : 260518681205)=0D=0A   =0D=
+=0ACAUTION : External Email - VALIDATE SENDER before CLICKING on Links/At=
+tachments=2E=0D=0A =0D=0A=0D=0A =0D=0A=0D=0ADear Ms=2E Kumari,=0D=0A=0D=0A=
+ =0D=0A=0D=0AI am deeply disappointed to see the PNO desk resorting to bu=
+reaucratic delaying tactics and shifting goalposts=2E=0D=0A=0D=0A =0D=0A=0D=
+=0ATo answer your question directly: Why was this Application ID not requ=
+ested by Mr=2E Amit Panwar in his previous email from the exact same PNO =
+Desk? Mr=2E Panwar clearly listed the requirements to resolve this issue,=
+ and I have already provided the original email from Mr=2E Prashant refle=
+cting the charges, my loan account number ending in 7200, and my confirma=
+tion to proceed=2E=0D=0A=0D=0A =0D=0A=0D=0AYour team already has the PDF =
+and email attachments=2E Pretending you cannot find the case file without=
+ an Application ID=E2=80=94an ID that your branch staff, Mr=2E Rahul and =
+Mr=2E Prashant, unethically withheld by refusing to communicate over offi=
+cial email=E2=80=94is highly manipulative=2E=0D=0A=0D=0A =0D=0A=0D=0AIf y=
+our team is genuinely struggling to locate the file in your internal syst=
+em, I direct your attention to my CIBIL report=2E Your team has conducted=
+ hard credit enquiries against my PAN card for this top-up loan=2E Axis B=
+ank cannot legally trigger a CIBIL enquiry without linking it to an inter=
+nal applicant profile or customer ID=2E=0D=0A=0D=0A =0D=0A=0D=0APlease us=
+e the following parameters, which are more than sufficient for any core b=
+anking system to trace an application:=0D=0A=0D=0A1 My Existing Axis Bank=
+ Auto Loan Agreement Number: AUR005311457200=0D=0A=0D=0A2 My Registered M=
+obile Number: 8800912481=2E=0D=0A=0D=0A3 My Full Name: Shikhar chandra=2E=
+=0D=0A=0D=0A4 The CIBIL Enquiry Date: April 2026=2E=0D=0A=0D=0A =0D=0A=0D=
+=0AI have already provided the required proof=2E Please stop delaying the=
+ investigation under Service Request Number 260518681205 and provide the =
+formal resolution under the confirmed terms (14=25 ROI, original processi=
+ng fee, no insurance) as per the bank=27s committed timeline=2E=0D=0A=0D=0A=
+ =0D=0A=0D=0AIf this runaround continues, I will forward this entire chai=
+n, including Mr=2E Panwar=E2=80=99s contradiction and your unauthorized C=
+IBIL tracking, straight to the Banking Ombudsman=2E=0D=0A=0D=0A =0D=0A=0D=
+=0AWarm regards,=0D=0A=0D=0AShikhar chandra=0D=0A=0D=0A8800912481=2E=0D=0A=
+=0D=0A =0D=0A=0D=0A    On 23 May 2026, at 17:58, PNO <pno=40axis=2Ebank=2E=
+in> wrote:=0D=0A  =EF=BB=BFDear Mr=2E Chandra,=0D=0A=0D=0A Thank you for =
+writing to Axis Bank=2E=0D=0A=0D=0A This is with reference to your e-mail=
+ dated 18-05-2026, in relation to the concerns raised on the auto loan to=
+p-up offer=2E=0D=0A=0D=0A We understand your concern in this regard, we r=
+equest you to kindly share the  application ID so that we may assist you =
+further and investigate the matter=2E=0D=0A=0D=0A We thank you for bankin=
+g with us and look forward to your continued patronage=2E=0D=0A=0D=0A Not=
+e:- Interactions are tracked via the Service Request number=2E We request=
+ you not to change the subject line in future correspondence=2E=0D=0A=0D=0A=
+ We assure you of the best of our services=2E=0D=0A=0D=0A You can check t=
+he status of your Service Request 24x7 instantly at https://sparsh=2Eaxis=
+=2Ebank=2Ein/myrequests/form-login=0D=0A=0D=0A Warm Regards,=0D=0A Shalin=
+i Kumari- (PNO Desk)=0D=0A Team Axis Bank=0D=0A Dil Se Open=0D=0A=0D=0A A=
+xis Bank will not ask for your CVV, OTP, PIN, Card Number, Passwords, etc=
+=2E Do not share these details with anyone=2E=0D=0A=0D=0A Report any fina=
+ncial or cyber related crimes immediately to Ministry of Home Affairs (MH=
+A) =E2=80=93 National Cyber Crime Reporting Portal via their toll-free he=
+lpline number =E2=80=981930=E2=80=99 or website =E2=80=93 https://cybercr=
+ime=2Egov=2Ein/=0D=0A --------------Original Message--------------=0D=0A=0D=
+=0A From: shikharchandra2006=40gmail=2Ecom=0D=0A Sent On: 18-05-2026 14:4=
+2:04=0D=0A To: Pno=40axis=2Ebank=2Ein=0D=0A Subject: Re: Urgent: Formal C=
+omplaint Against Unethical Practices, Forced Insurance, Processing Fee Ma=
+nipulation, and Request for Account/Locker Closure=2E (CaseId : 260515562=
+668)=0D=0A   =0D=0ACAUTION : External Email - VALIDATE SENDER before CLIC=
+KING on Links/Attachments=2E=0D=0A =0D=0A=0D=0A =0D=0A=0D=0ADear Mr=2E Pa=
+nwar=0D=0A=0D=0A =0D=0A=0D=0AThank you for your prompt response and for i=
+nitiating a formal review of this matter from the Principal Nodal Officer=
+=E2=80=99s desk=2E=0D=0A=0D=0A =0D=0A=0D=0AAs requested, please find the =
+required details and confirmations below to resolve this issue:=0D=0A=0D=0A=
+ =0D=0A=0D=0A =0D=0A=0D=0A1=2E Copy of the Email Offer from Mr=2EPrashant=
+: I have attached the screenshot/PDF of the original email received from =
+Mr=2E Prashant (SM Auto Loan, Lucknow) dated April 16, 2026=2E This clear=
+ly proves that the initial quote had the lower processing fee before the =
+local team attempted to inflate it to 2=25=2E Please note that after this=
+ first email on April 16th, Mr=2ERahul and Mr=2EPrashant explicitly refus=
+ed to provide any further updates or loan quotes in writing via official =
+email=2E=0D=0A=0D=0A       Consequently, all subsequent negotiations, rat=
+e revisions, and arguments regarding mandatory insurance were conducted s=
+trictly via verbal phone calls and WhatsApp, despite my repeated requests=
+ for official email communication=2E=0D=0A=0D=0A =0D=0A=0D=0A2=2E Last Fo=
+ur Digits of the Loan Account Number: The last four digits of my ongoing =
+Axis Bank Auto Loan account are 7200=2E=0D=0A=0D=0A =0D=0A=0D=0A3=2E Conf=
+irmation to Proceed under Revised Terms: Yes, I hereby confirm that I wis=
+h to proceed with the top-up loan, provided it is sanctioned under the fa=
+ir, revised terms you have mentioned: an ROI of 14=25, the original lower=
+ processing fee 1=25, and absolutely NO forced insurance bundling=2E=0D=0A=
+=0D=0A =0D=0A=0D=0A4=2E Insurance Policy Number: No new insurance policy =
+has been issued or communicated to me yet, as I blocked the process the m=
+oment Mr=2E Rahul and Mr=2EPrashant aggressively insisted it was =22manda=
+tory=22 and refused to give that statement to me in writing=2E=0D=0A=0D=0A=
+ =0D=0A=0D=0AFurthermore, as a high-tier customer with an excellent CIBIL=
+ score of 776 and a flawless track record of 22 consecutive on-time payme=
+nts on this exact Axis Auto Loan (as per my credit records), I appreciate=
+ the corporate office stepping in to correct the egregious behavior of th=
+e Shaheed Path Branch (Lucknow) team=2E=0D=0A=0D=0A =0D=0A=0D=0APlease le=
+t me know the next steps to sign the digital agreement or execute the loa=
+n under these corrected terms=2E=0D=0A=0D=0A =0D=0A=0D=0AWarm regardsShik=
+har chandra8800912481=2E        On 17 May 2026, at 14:58, PNO <pno=40axis=
+=2Ebank=2Ein> wrote:=0D=0A  =EF=BB=BFDear Mr=2E Chandra,=0D=0A=0D=0A Than=
+k you for writing to Axis Bank=2E=0D=0A=0D=0A This is with reference to y=
+our e-mail dated 15-05-2026, in relation to the concerns raised on the au=
+to loan top-up offer=2E=0D=0A=0D=0A To enable us to review the matter in =
+detail and assist you with an appropriate resolution, we request you to k=
+indly share the following details:=0D=0A=0D=0A - Copy of the email offer =
+received from Mr=2E Prashant, clearly reflecting the applicable charges=0D=
+=0A - Confirmation of the last four digits of the loan account number for=
+ which the top-up was discussed=0D=0A - Confirmation whether you wish to =
+proceed with the loan under revised terms (ROI 14=25, lower processing fe=
+e, and without insurance)=0D=0A - Insurance policy number, if already iss=
+ued/communicated=0D=0A=0D=0A Upon receipt of the above information, we sh=
+all take this forward for detailed review and assist you accordingly=2E=0D=
+=0A We appreciate your cooperation in this regard=2E=0D=0A=0D=0A Note:- I=
+nteractions are tracked via the Service Request number=2E We request you =
+not to change the subject line in future correspondence=2E For new querie=
+s or concerns, please initiate a new email and enable us to promptly addr=
+ess your specific queries/complaints=2E=0D=0A=0D=0A We assure you the bes=
+t of our services=2E=0D=0A=0D=0A You can check the status of your service=
+ request 24x7 instantly at https://sparsh=2Eaxis=2Ebank=2Ein/myrequests/f=
+orm-login=0D=0A=0D=0A Warm Regards,=0D=0A Amit Panwar - (PNO Desk)=0D=0A =
+Team Axis Bank=0D=0A Dil Se Open=0D=0A=0D=0A Kindly refer the below link =
+for Axis Support: https://application=2Eaxis=2Ebank=2Ein/webforms/axis-su=
+pport/index=2Easpx=0D=0A=0D=0A Axis Bank will not ask for your CVV, OTP, =
+PIN, Card Number, Passwords, etc=2E Do not share these details with anyon=
+e=2E=0D=0A=0D=0A Report any financial or cyber related crimes immediately=
+ to Ministry of Home Affairs (MHA) =E2=80=93 National Cyber Crime Reporti=
+ng Portal via their toll-free helpline number =E2=80=981930=E2=80=99 or w=
+ebsite =E2=80=93 https://cybercrime=2Egov=2Ein/=0D=0A=0D=0A -------------=
+-Original Message--------------=0D=0A=0D=0A From: shikharchandra2006=40gm=
+ail=2Ecom=0D=0A Sent On: 15-05-2026 22:17:06=0D=0A To: shaheedpath=2Eluck=
+now=40axisbank=2Ecom=0D=0A CC: circlenodalofficer=2Elucknow=40axisbank=2E=
+com, nodal=2Eofficer=40axis=2Ebank=2Ein, pno=40axis=2Ebank=2Ein, 552839=40=
+axisbank=2Ecom=0D=0A Subject: Urgent: Formal Complaint Against Unethical =
+Practices, Forced Insurance, Processing Fee Manipulation, and Request for=
+ Account/Locker Closure=2E=0D=0A   =0D=0ACAUTION : External Email - VALID=
+ATE SENDER before CLICKING on Links/Attachments=2E=0D=0A =0D=0A=0D=0A =0D=
+=0A=0D=0ADear Concern =0D=0A=0D=0A =0D=0A=0D=0AI am writing to lodge a se=
+vere, formal complaint regarding the egregious lack of professionalism, u=
+nethical sales tactics, policy manipulation, and outright harassment I ha=
+ve faced from your Auto Loan team in Lucknow (specifically operating thro=
+ugh the Shaheed Path branch)=2E=0D=0A=0D=0A =0D=0A=0D=0AI have a long-sta=
+nding banking relationship with Axis Bank, which includes my savings acco=
+unt as well as my parents=27 accounts and family bank lockers=2E However,=
+ due to the deeply unethical treatment detailed below, I am prepared to c=
+lose all our family services with Axis Bank immediately unless this matte=
+r is strictly addressed=2E=0D=0A=0D=0A =0D=0A=0D=0ABackground of the Inci=
+dent:=0D=0A=0D=0A =0D=0A=0D=0A1=2E Unsolicited Approach =26 Data Sharing:=
+ I was contacted by an executive claiming to represent Axis Bank, offerin=
+g a top-up loan on my existing ongoing Axis auto loan=2E To ensure safety=
+, I requested an in-person or branch-vetted contact=2E I was subsequently=
+ connected with Mr=2ERahul from the Shaheed Path Branch, Lucknow=2E Trust=
+ing his credentials, I shared my documents for offer generation=2E=0D=0A=0D=
+=0A =0D=0A=0D=0A2=2E Third-Party Harassment =26 Broken Promises: Immediat=
+ely after, I was bombarded with aggressive calls from various agents=2E W=
+hen escalated, Mr=2E Rahul admitted these were =22third-party agents=22 a=
+nd promised the calls would stop=2E Instead, the harassment intensified=2E=
+ I received forceful, highly inappropriate, and aggressive calls demandin=
+g I accept the loan=2E Despite Mr=2ERahul=27s explicit assurances that ac=
+tion would be taken regarding this unacceptable behaviour, no escalation =
+was ever done, and absolutely no apology neither verbal nor written was e=
+ver provided to me by Mr=2ERahul or Mr=2EPrashant for the misconduct of t=
+hese agents=2E=0D=0A=0D=0A =0D=0A=0D=0A3=2E Forced Insurance Bundling (Vi=
+olation of RBI Guidelines): On April 15, 2026, I received an official ema=
+il offer from Mr=2EPrashant (SM Auto Loan, Lucknow)=2E Upon reviewing it,=
+ I noticed an insurance premium added to the top-up loan=2E Since my prim=
+ary auto loan is already insured, I requested a waiver=2E Mr=2ERahul and =
+Mr=2EPrashant flatly refused, claiming insurance is =22mandatory=2E=22 Wh=
+en I cited RBI guidelines stating that bundling insurance with loans is n=
+ot mandatory, they refused to provide their stance in writing and effecti=
+vely denied the loan verbally=2E=0D=0A=0D=0A Deceptive Pricing =26 Financ=
+ial Manipulation:In need of the loan, I contacted my original car dealers=
+hip loan coordinators Mr=2ESaurabh and Mr=2EGyanendra, to intervene=2E Th=
+ey successfully negotiated with Mr=2E Rahul=E2=80=99s team to reduce the =
+interest rate from an initial 15=2E51=25 to 14=25=2E =0D=0A=0D=0AHowever,=
+ upon receiving the revised quote, I discovered that Mr=2ERahul and Mr=2E=
+Prashant had deceptively inflated the processing fee to 2=25 (which was i=
+nitially quoted around 1=25 to 1=2E5=25)=2E When caught, they fabricated =
+a story claiming the initial email quote was a =22mistake=22 and cited a =
+fictitious =22policy revision from May 1st=2E=22=0D=0A=0D=0A =0D=0A=0D=0A=
+The Core Issues:=0D=0A=0D=0A =0D=0A=0D=0A=26bull; Refusal of Written Comm=
+unication: Throughout this ordeal, both Mr=2ERahul and Mr=2EPrashant cons=
+istently refused to provide their justifications, the 2=25 fee rule, or t=
+he mandatory insurance clause in writing=2E A regulated bank refusing to =
+put its terms on an official email is a massive red flag pointing to frau=
+dulent sales targets=2E=0D=0A=0D=0A =0D=0A=0D=0A=26bull; Unprofessional U=
+ltimatum: When I confronted Mr=2E Rahul about this unprofessional behavio=
+r, I was bluntly told to =22take a loan from another bank=2E=22=0D=0A=0D=0A=
+ =0D=0A=0D=0AFinal Demands =26 Ultimatum:=0D=0A=0D=0A =0D=0A=0D=0AAs a lo=
+ng-standing customer whose entire family trusts Axis Bank, I am deeply ap=
+palled by this predatory and deceitful behaviour=2E For your context, my =
+family belongs to a highly respected background of public service and fin=
+ancial regulation=E2=80=94including my father Mr=2E Ramesh Chand, who is =
+an IFS Officer serves as Additional Principal Chief Conservator of Forest=
+s (All India Services, 1986 Batch), my uncle Mr=2E Sandeep Kumar, who is =
+an IRS Officer serves as a Principal Chief Commissioner of Income Tax (Al=
+l India Services, 1989 Batch), and my aunt Mrs=2E Shraddha Kumar, who is =
+posted with the Reserve Bank of India (RBI) in Lucknow=2E=0D=0A=0D=0A =0D=
+=0A=0D=0AGiven this background, we are acutely aware of consumer rights, =
+fair banking practices, and strict RBI guidelines regarding the illegal b=
+undling of insurance and deceptive pricing tactics=2E=0D=0A=0D=0A =0D=0A=0D=
+=0ABefore I approach the Banking Ombudsman (Reserve Bank of India)regardi=
+ng forced insurance bundling, bait-and-switch processing fees, and third-=
+party harassment, I require the following from your nodal office:=0D=0A=0D=
+=0A =0D=0A=0D=0A1=2E A formal, written investigation into the conduct of =
+Mr=2E Rahul and Mr=2E Prashant regarding fee manipulation and their failu=
+re to address third-party harassment=2E=0D=0A=0D=0A =0D=0A=0D=0A2=2E A de=
+finitive written statement from Axis Bank explaining why a customer is be=
+ing forced into a bundled insurance policy against RBI mandates=2E=0D=0A=0D=
+=0A =0D=0A=0D=0A3=2E If Axis Bank fails to provide a fair, transparent to=
+p-up loan offer (with the agreed 14=25 ROI, original 1=25 processing fee,=
+ and insurance waived) along with an official apology within  7 business =
+days, please treat this letter as my formal request to initiate the closu=
+re and withdrawal of all services, savings accounts, and locker facilitie=
+s held by myself and my family members with Axis Bank=2E=0D=0A=0D=0A =0D=0A=
+=0D=0AI expect an acknowledgment of this email and a written response wit=
+hin the stipulated regulatory timeline=2E=0D=0A=0D=0A =0D=0A=0D=0ASincere=
+ly=0D=0A=0D=0AShikhar Chandra =0D=0A=0D=0AExisting Auto Loan/Savings Acco=
+unt No: 912010049138165=2E=0D=0A=0D=0AContact Number: 8800912481=2E=0D=0A=
+=0D=0ALocation: Lucknow, UP=2E From: Prashant4 Srivastava <552839=40axisb=
+ank=2Ecom>=0D=0ADate: 16 April 2026 at 18:13:12 IST=0D=0ATo: shikharchand=
+ra2006=40gmail=2Ecom=0D=0ASubject:SHIKHAR CHANDRA=0D=0A  =EF=BB=BFDear Si=
+r, Pls find details and confirm for disbursement  Name- Shikar Chandra In=
+surance 8298/-loan amount -480000/-Total loan amount -488298/-EMI for 36 =
+months- 17049/-P f =26 other charges-7152/-Net diabursement-472848/-1st E=
+MI due date- 01=2E05=2E2025ROI 15=2E51=25  Thanks =26 Regards,Prashant Sr=
+ivastavaSM -Auto LoanLucknow9838966904 AXIS BANK LTDE Mail- Prashant4=2Es=
+rivastava=40axisbank=2Ecom Disclaimer: =22Information contained and trans=
+mitted by this E-MAIL including any attachment is proprietary to Axis Ban=
+k Ltd and is intended solely for the addressee/s, and may contain informa=
+tion that is privileged, confidential or exempt from disclosure under app=
+licable law=2E Access to this e-mail and/or to the attachment by anyone e=
+lse is unauthorized=2E If this is a forwarded message, the content and th=
+e views expressed in this E-MAIL may not reflect those of the Bank=2E If =
+you are not the intended recipient, an agent of the intended recipient or=
+ a person responsible for delivering the information to the named recipie=
+nt, you are notified that any use, distribution, transmission, printing, =
+copying or dissemination of this information in any way or in any manner =
+is strictly prohibited=2E If you are not the intended recipient of this m=
+ail kindly delete from your system and inform the sender=2E There is no g=
+uarantee that the integrity of this communication has been maintained and=
+ nor is this communication free of viruses, interceptions or interference=
+=2E=22 Disclaimer: =22Information contained and transmitted by this E-MAI=
+L including any attachment is proprietary to Axis Bank Ltd and is intende=
+d solely for the addressee/s, and may contain information that is privile=
+ged, confidential or exempt from disclosure under applicable law=2E Acces=
+s to this e-mail and/or to the attachment by anyone else is unauthorized=2E=
+ If this is a forwarded message, the content and the views expressed in t=
+his E-MAIL may not reflect those of the Bank=2E If you are not the intend=
+ed recipient, an agent of the intended recipient or a person responsible =
+for delivering the information to the named recipient, you are notified t=
+hat any use, distribution, transmission, printing, copying or disseminati=
+on of this information in any way or in any manner is strictly prohibited=
+=2E If you are not the intended recipient of this mail kindly delete from=
+ your system and inform the sender=2E There is no guarantee that the inte=
+grity of this communication has been maintained and nor is this communica=
+tion free of viruses, interceptions or interference=2E=22Click here to un=
+subscribe Click  here to unsubscribe
+
+--_=aspNetEmail=_3dfcc589d0904690b5365af699141f13
+Content-Type: text/html;
+	charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<style type=3D"text/css">body, p, table, td, table td, span, th, table th, =
+a, a:link, a:visited, a:hover, div, span, li, ul, ul li, label, input{	font=
+-weight: normal;	font-size: 12px;	font-family: Verdana, Arial, Helvetica, s=
+ans-serif;	}</style><span style=3D"font-size:10px"><span style=3D"font-fami=
+ly:Arial,Helvetica,sans-serif">Dear Mr. Chandra,<br />=0A=
+<br />=0A=
+Thank you for writing to Axis Bank.&nbsp;<br />=0A=
+<br />=0A=
+We acknowledge your email dated 23-05-2026 in relation to concerns raised o=
+n the auto loan top-up offer.<br />=0A=
+<br />=0A=
+The reference number for the interaction no is=E2=80=AF260523995226.<br />=
+=0A=
+<br />=0A=
+We wish to inform you that we are actively working on the concern raised by=
+ you and request you to allow us some more time to provide appropriate assi=
+stance/ resolution.&nbsp;<br />=0A=
+<br />=0A=
+We will respond to you within 3 working days (excluding weekends and bank h=
+olidays). We thank you for banking with us and look forward to your continu=
+ed patronage.&nbsp;<br />=0A=
+<br />=0A=
+Note: - Interactions are tracked via the Service Request number. We request=
+ you not to change the subject line in future correspondence.&nbsp;<br />=
+=0A=
+<br />=0A=
+We assure you the best of our services.&nbsp;<br />=0A=
+<br />=0A=
+You can check the status of your Service Request 24x7 instantly at https://=
+sparsh.axis.bank.in/myrequests/form-login&nbsp;<br />=0A=
+<br />=0A=
+Warm Regards,<br />=0A=
+Pooja Kamble &ndash; (PNO Desk)<br />=0A=
+Team Axis Bank<br />=0A=
+Dil Se Open&nbsp;<br />=0A=
+<br />=0A=
+Axis Bank will not ask for your CVV, OTP, PIN, Card Number, Passwords, etc.=
+ Do not share these details with anyone. Report any financial or cyber rela=
+ted crimes immediately to Ministry of Home Affairs (MHA) &ndash; National C=
+yber Crime Reporting Portal via their toll-free helpline number &lsquo;1930=
+&rsquo; or website &ndash;https://cybercrime.gov.in</span></span><br />=0A=
+<br />=0A=
+--------------Original Message--------------<br />=0A=
+<br />=0A=
+<span style=3D"font-family:verdana; font-size:10pt">From: shikharchandra200=
+6@gmail.com<br />=0A=
+Sent On: 23-05-2026 18:36:19<br />=0A=
+To: Pno@axis.bank.in<br />=0A=
+Subject: Re: Urgent: Formal Complaint Against Unethical Practices, Forced I=
+nsurance, Processing Fee Manipulation, and Request for Account/Locker Closu=
+re. (CaseId : 260518681205)</span><br />=0A=
+&nbsp;=0A=
+<div dir=3D"auto">=0A=
+<h1 style=3D"text-align:center">CAUTION : External Email - VALIDATE SENDER =
+before CLICKING on Links/Attachments.</h1>=0A=
+=0A=
+<div>=0A=
+<div dir=3D"ltr">&nbsp;</div>=0A=
+=0A=
+<div dir=3D"ltr">=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<div>=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left"><span style=3D"=
+font-size:14px"><span style=3D"font-family:Arial">Dear Ms. Kumari,</span></=
+span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left"><span style=3D"=
+font-size:14px"><span style=3D"font-family:Arial">I am deeply disappointed =
+to see the PNO desk resorting to bureaucratic delaying tactics and shifting=
+ goalposts.</span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left"><span style=3D"=
+font-family:Arial; font-size:14px">To answer your question directly: Why wa=
+s this Application ID not requested by Mr. Amit Panwar in his previous emai=
+l from the exact same PNO Desk? Mr. Panwar clearly listed the requirements =
+to resolve this issue, and I have already provided the original email from =
+Mr. Prashant reflecting the charges, my loan account number ending in 7200,=
+ and my confirmation to proceed.</span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left"><span style=3D"=
+font-size:14px"><span style=3D"font-family:Arial">Your team already has the=
+ PDF and email attachments. Pretending you cannot find the case file withou=
+t an Application ID&mdash;an ID that your branch staff, Mr. Rahul and Mr. P=
+rashant, unethically withheld by refusing to communicate over official emai=
+l&mdash;is highly manipulative.</span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left"><span style=3D"=
+font-family:Arial; font-size:14px">If your team is genuinely struggling to =
+locate the file in your internal system, I direct your attention to my CIBI=
+L report. Your team has conducted hard credit enquiries against my PAN card=
+ for this top-up loan. Axis Bank cannot legally trigger a CIBIL enquiry wit=
+hout linking it to an internal applicant profile or customer ID.</span></p>=
+=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left"><span style=3D"=
+font-size:14px"><span style=3D"font-family:Arial">Please use the following =
+parameters, which are more than sufficient for any core banking system to t=
+race an application:</span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:40px; margin-right:0; text-align:left"><span style=
+=3D"font-family:Arial; font-size:14px">1 My Existing Axis Bank Auto Loan Ag=
+reement Number:&nbsp;</span><span style=3D"color:#4d4d4d; font-family:Arial=
+"><strong><span style=3D"font-size:small">AUR005311457200</span></strong></=
+span></p>=0A=
+=0A=
+<p style=3D"margin-left:40px; margin-right:0; text-align:left"><span style=
+=3D"font-family:Arial; font-size:14px">2 My Registered Mobile Number:&nbsp;=
+8800912481.</span></p>=0A=
+=0A=
+<p style=3D"margin-left:40px; margin-right:0; text-align:left"><span style=
+=3D"font-family:Arial; font-size:14px">3 My Full Name:&nbsp;Shikhar chandra=
+.</span></p>=0A=
+=0A=
+<p style=3D"margin-left:40px; margin-right:0; text-align:left"><span style=
+=3D"font-family:Arial; font-size:14px">4 The CIBIL Enquiry Date:&nbsp;April=
+ 2026.</span></p>=0A=
+=0A=
+<p style=3D"margin-left:40px; margin-right:0; text-align:left">&nbsp;</p>=
+=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left"><span style=3D"=
+font-family:Arial; font-size:14px">I have already provided the required pro=
+of. Please stop delaying the investigation under Service Request Number 260=
+518681205 and provide the formal resolution under the confirmed terms (14% =
+ROI, original processing fee, no insurance) as per the bank&#39;s committed=
+ timeline.</span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left"><span style=3D"=
+font-size:14px"><span style=3D"font-family:Arial">If this runaround continu=
+es, I will forward this entire chain, including Mr. Panwar&rsquo;s contradi=
+ction and your unauthorized CIBIL tracking, straight to the Banking Ombudsm=
+an.</span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left"><span style=3D"=
+font-size:14px"><span style=3D"font-family:Arial">Warm regards,</span></spa=
+n></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left"><span style=3D"=
+font-family:Arial"><span style=3D"font-size:14px">Shikhar chandra</span></s=
+pan></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left"><span style=3D"=
+font-family:Arial"><span style=3D"font-size:14px">8800912481.</span></span>=
+</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left">&nbsp;</p>=0A=
+</div>=0A=
+</div>=0A=
+</div>=0A=
+</div>=0A=
+=0A=
+<div dir=3D"auto">=0A=
+<div dir=3D"ltr">=0A=
+<div>=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left">&nbsp;</p>=0A=
+=0A=
+<div>&nbsp;</div>=0A=
+</div>=0A=
+</div>=0A=
+=0A=
+<div dir=3D"ltr">&nbsp;=0A=
+<blockquote>On 23 May 2026, at 17:58, PNO &lt;pno@axis.bank.in&gt; wrote:<b=
+r />=0A=
+&nbsp;</blockquote>=0A=
+</div>=0A=
+=0A=
+<blockquote>=0A=
+<div dir=3D"ltr">=EF=BB=BF<span style=3D"color:#000000"><span style=3D"font=
+-size:10px"><span style=3D"font-family:Arial,Helvetica,sans-serif">Dear Mr.=
+ Chandra,<br />=0A=
+<br />=0A=
+Thank you for writing to Axis Bank.<br />=0A=
+<br />=0A=
+This is with reference to your e-mail dated 18-05-2026, in relation to the =
+concerns raised on the auto loan top-up offer.<br />=0A=
+<br />=0A=
+We understand your concern in this regard, we request you to kindly share t=
+he <strong> application ID</strong> so that we may assist you further and i=
+nvestigate the matter.<br />=0A=
+<br />=0A=
+We thank you for banking with us and look forward to your continued patrona=
+ge.<br />=0A=
+<br />=0A=
+Note:- Interactions are tracked via the Service Request number. We request =
+you not to change the subject line in future correspondence.<br />=0A=
+<br />=0A=
+We assure you of the best of our services.<br />=0A=
+<br />=0A=
+You can check the status of your Service Request 24x7 instantly at https://=
+sparsh.axis.bank.in/myrequests/form-login<br />=0A=
+<br />=0A=
+Warm Regards,<br />=0A=
+Shalini Kumari- (PNO Desk)<br />=0A=
+Team Axis Bank<br />=0A=
+Dil Se Open<br />=0A=
+<br />=0A=
+Axis Bank will not ask for your CVV, OTP, PIN, Card Number, Passwords, etc.=
+ Do not share these details with anyone.<br />=0A=
+<br />=0A=
+Report any financial or cyber related crimes immediately to Ministry of Hom=
+e Affairs (MHA) &ndash; National Cyber Crime Reporting Portal via their tol=
+l-free helpline number &lsquo;1930&rsquo; or website &ndash; https://cyberc=
+rime.gov.in/<br />=0A=
+--------------Original Message--------------<br />=0A=
+<br />=0A=
+From: shikharchandra2006@gmail.com<br />=0A=
+Sent On: 18-05-2026 14:42:04<br />=0A=
+To: Pno@axis.bank.in<br />=0A=
+Subject: Re: Urgent: Formal Complaint Against Unethical Practices, Forced I=
+nsurance, Processing Fee Manipulation, and Request for Account/Locker Closu=
+re. (CaseId : 260515562668)</span></span></span><br />=0A=
+&nbsp;=0A=
+<div dir=3D"auto">=0A=
+<h1 style=3D"text-align:center"><span style=3D"color:#000000"><span style=
+=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,sans-serif">=
+CAUTION : External Email - VALIDATE SENDER before CLICKING on Links/Attachm=
+ents.</span></span></span></h1>=0A=
+=0A=
+<div>=0A=
+<div dir=3D"ltr">&nbsp;</div>=0A=
+=0A=
+<div dir=3D"ltr">=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">Dear Mr. Panwar</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">Thank you for your prompt response and for initiating a formal rev=
+iew of this matter from the Principal Nodal Officer&rsquo;s desk.</span></s=
+pan></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">As requested, please find the required details and confirmations b=
+elow to resolve this issue:</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0"><span style=3D"color:#000000"=
+><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,=
+sans-serif"><strong>1. Copy of the Email Offer from Mr.Prashant:</strong> I=
+ have attached the screenshot/PDF of the original email received from Mr. P=
+rashant (SM Auto Loan, Lucknow) dated April 16, 2026. This clearly proves t=
+hat the initial quote had the lower processing fee before the local team at=
+tempted to inflate it to 2%. <strong>Please note that after this first emai=
+l on April 16th, Mr.Rahul and Mr.Prashant explicitly refused to provide any=
+ further updates or loan quotes in writing via official email.</strong></sp=
+an></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0"><span style=3D"color:#000000"=
+><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,=
+sans-serif"><strong>&nbsp; &nbsp; &nbsp; &nbsp;Consequently, all subsequent=
+ negotiations, rate revisions, and arguments regarding mandatory insurance =
+were conducted strictly via verbal phone calls and WhatsApp, despite my rep=
+eated requests for official email communication.</strong></span></span></sp=
+an></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0"><span style=3D"color:#000000"=
+><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,=
+sans-serif"><strong>2. Last Four Digits of the Loan Account Number:</strong=
+> The last four digits of my ongoing Axis Bank Auto Loan account are <stron=
+g>7200</strong>.</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0"><span style=3D"color:#000000"=
+><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,=
+sans-serif"><strong>3. Confirmation to Proceed under Revised Terms: Yes, I =
+hereby confirm</strong> that I wish to proceed with the top-up loan, provid=
+ed it is sanctioned under the fair, revised terms you have mentioned: an <s=
+trong>ROI of 14%, the original lower processing fee 1%, and absolutely NO f=
+orced insurance bundling.</strong></span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0"><span style=3D"color:#000000"=
+><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,=
+sans-serif">4. Insurance Policy Number: No new insurance policy has been is=
+sued or communicated to me yet, as I blocked the process the moment Mr. Rah=
+ul and Mr.Prashant aggressively insisted it was &quot;mandatory&quot; and r=
+efused to give that statement to me in writing.</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">Furthermore, as a high-tier customer with an excellent CIBIL score=
+ of 776 and a flawless track record of 22 consecutive on-time payments on t=
+his exact Axis Auto Loan (as per my credit records), I appreciate the corpo=
+rate office stepping in to correct the egregious behavior of the Shaheed Pa=
+th Branch (Lucknow) team.</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">Please let me know the next steps to sign the digital agreement or=
+ execute the loan under these corrected terms.</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">Warm regards</span></span></span></p>=0A=
+=0A=
+<div><span style=3D"color:#000000"><span style=3D"font-size:10px"><span sty=
+le=3D"font-family:Arial,Helvetica,sans-serif">Shikhar chandra</span></span>=
+</span></div>=0A=
+=0A=
+<div><span style=3D"color:#000000"><span style=3D"font-size:10px"><span sty=
+le=3D"font-family:Arial,Helvetica,sans-serif">8800912481.</span></span></sp=
+an></div>=0A=
+=0A=
+<div>&nbsp;</div>=0A=
+</div>=0A=
+</div>=0A=
+</div>=0A=
+=0A=
+<div dir=3D"auto">=0A=
+<div dir=3D"ltr">=0A=
+<div>&nbsp;</div>=0A=
+</div>=0A=
+</div>=0A=
+=0A=
+<div>&nbsp;</div>=0A=
+=0A=
+<div dir=3D"auto">=0A=
+<div dir=3D"ltr">=0A=
+<div>&nbsp;</div>=0A=
+</div>=0A=
+</div>=0A=
+=0A=
+<div>&nbsp;</div>=0A=
+=0A=
+<div dir=3D"auto">=0A=
+<div dir=3D"ltr">=0A=
+<div>&nbsp;</div>=0A=
+</div>=0A=
+=0A=
+<div dir=3D"ltr">&nbsp;=0A=
+<blockquote><span style=3D"color:#000000"><span style=3D"font-size:10px"><s=
+pan style=3D"font-family:Arial,Helvetica,sans-serif">On 17 May 2026, at 14:=
+58, PNO &lt;pno@axis.bank.in&gt; wrote:</span></span></span><br />=0A=
+&nbsp;</blockquote>=0A=
+</div>=0A=
+=0A=
+<blockquote>=0A=
+<div dir=3D"ltr"><span style=3D"color:#000000"><span style=3D"font-size:10p=
+x"><span style=3D"font-family:Arial,Helvetica,sans-serif">=EF=BB=BFDear Mr.=
+ Chandra,<br />=0A=
+<br />=0A=
+Thank you for writing to Axis Bank.<br />=0A=
+<br />=0A=
+This is with reference to your e-mail dated 15-05-2026, in relation to the =
+concerns raised on the auto loan top-up offer.<br />=0A=
+<br />=0A=
+To enable us to review the matter in detail and assist you with an appropri=
+ate resolution, we request you to kindly share the following details:<br />=
+=0A=
+<br />=0A=
+- Copy of the email offer received from Mr. Prashant, clearly reflecting th=
+e applicable charges<br />=0A=
+- Confirmation of the last four digits of the loan account number for which=
+ the top-up was discussed<br />=0A=
+- Confirmation whether you wish to proceed with the loan under revised term=
+s (ROI 14%, lower processing fee, and without insurance)<br />=0A=
+- Insurance policy number, if already issued/communicated<br />=0A=
+<br />=0A=
+Upon receipt of the above information, we shall take this forward for detai=
+led review and assist you accordingly.<br />=0A=
+We appreciate your cooperation in this regard.<br />=0A=
+<br />=0A=
+Note:- Interactions are tracked via the Service Request number. We request =
+you not to change the subject line in future correspondence. For new querie=
+s or concerns, please initiate a new email and enable us to promptly addres=
+s your specific queries/complaints.<br />=0A=
+<br />=0A=
+We assure you the best of our services.<br />=0A=
+<br />=0A=
+You can check the status of your service request 24x7 instantly at https://=
+sparsh.axis.bank.in/myrequests/form-login<br />=0A=
+<br />=0A=
+Warm Regards,<br />=0A=
+Amit Panwar - (PNO Desk)<br />=0A=
+Team Axis Bank<br />=0A=
+Dil Se Open<br />=0A=
+<br />=0A=
+Kindly refer the below link for Axis Support: https://application.axis.bank=
+.in/webforms/axis-support/index.aspx<br />=0A=
+<br />=0A=
+Axis Bank will not ask for your CVV, OTP, PIN, Card Number, Passwords, etc.=
+ Do not share these details with anyone.<br />=0A=
+<br />=0A=
+Report any financial or cyber related crimes immediately to Ministry of Hom=
+e Affairs (MHA) &ndash; National Cyber Crime Reporting Portal via their tol=
+l-free helpline number &lsquo;1930&rsquo; or website &ndash; https://cyberc=
+rime.gov.in/<br />=0A=
+<br />=0A=
+--------------Original Message--------------<br />=0A=
+<br />=0A=
+From: shikharchandra2006@gmail.com<br />=0A=
+Sent On: 15-05-2026 22:17:06<br />=0A=
+To: shaheedpath.lucknow@axisbank.com<br />=0A=
+CC: circlenodalofficer.lucknow@axisbank.com, nodal.officer@axis.bank.in, pn=
+o@axis.bank.in, 552839@axisbank.com<br />=0A=
+Subject: Urgent: Formal Complaint Against Unethical Practices, Forced Insur=
+ance, Processing Fee Manipulation, and Request for Account/Locker Closure.<=
+/span></span></span><br />=0A=
+&nbsp;=0A=
+<h1 style=3D"text-align:center"><span style=3D"color:#000000"><span style=
+=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,sans-serif">=
+CAUTION : External Email - VALIDATE SENDER before CLICKING on Links/Attachm=
+ents.</span></span></span></h1>=0A=
+=0A=
+<div>=0A=
+<div dir=3D"ltr">&nbsp;</div>=0A=
+=0A=
+<div dir=3D"ltr">=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">Dear Concern&nbsp;</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left"><span style=3D"=
+color:#000000"><span style=3D"font-size:10px"><span style=3D"font-family:Ar=
+ial,Helvetica,sans-serif">I am writing to lodge a severe, formal complaint =
+regarding the egregious lack of professionalism, unethical sales tactics, p=
+olicy manipulation, and outright harassment I have faced from your Auto Loa=
+n team in Lucknow (specifically operating through the Shaheed Path branch).=
+</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0; text-align:left"><span style=3D"=
+color:#000000"><span style=3D"font-size:10px"><span style=3D"font-family:Ar=
+ial,Helvetica,sans-serif">I have a long-standing banking relationship with =
+Axis Bank, which includes my savings account as well as my parents&#39; acc=
+ounts and family bank lockers. However, due to the deeply unethical treatme=
+nt detailed below, I am prepared to close all our family services with Axis=
+ Bank immediately unless this matter is strictly addressed.</span></span></=
+span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif"><strong>Background of the Incident:</strong></span></span></span><=
+/p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0"><span style=3D"color:#000000"=
+><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,=
+sans-serif">1. <strong>Unsolicited Approach &amp; Data Sharing:</strong> I =
+was contacted by an executive claiming to represent Axis Bank, offering a t=
+op-up loan on my existing ongoing Axis auto loan. To ensure safety, I reque=
+sted an in-person or branch-vetted contact. I was subsequently connected wi=
+th Mr.Rahul from the Shaheed Path Branch, Lucknow. Trusting his credentials=
+, I shared my documents for offer generation.</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0"><span style=3D"color:#000000"=
+><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,=
+sans-serif">2. <strong>Third-Party Harassment &amp; Broken Promises:</stron=
+g> Immediately after, I was bombarded with aggressive calls from various ag=
+ents. When escalated, Mr. Rahul admitted these were &quot;third-party agent=
+s&quot; and promised the calls would stop. Instead, the harassment intensif=
+ied. I received forceful, highly inappropriate, and aggressive calls demand=
+ing I accept the loan. Despite Mr.Rahul&#39;s explicit assurances that acti=
+on would be taken regarding this unacceptable behaviour, <strong>no escalat=
+ion was ever done, and absolutely no apology neither verbal nor written was=
+ ever provided to me by Mr.Rahul or Mr.Prashant for the misconduct of these=
+ agents.</strong></span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0"><span style=3D"color:#000000"=
+><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,=
+sans-serif">3. <strong>Forced Insurance Bundling (Violation of RBI Guidelin=
+es):</strong> On April 15, 2026, I received an official email offer from <s=
+trong>Mr.Prashant (SM Auto Loan, Lucknow)</strong>. Upon reviewing it, I no=
+ticed an insurance premium added to the top-up loan. Since my primary auto =
+loan is already insured, I requested a waiver. Mr.Rahul and Mr.Prashant fla=
+tly refused, claiming insurance is &quot;mandatory.&quot; When I cited RBI =
+guidelines stating that bundling insurance with loans is not mandatory, the=
+y refused to provide their stance in writing and effectively denied the loa=
+n verbally.</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0">&nbsp;</p>=0A=
+</div>=0A=
+=0A=
+<div><span style=3D"color:#000000"><span style=3D"font-size:10px"><span sty=
+le=3D"font-family:Arial,Helvetica,sans-serif"><strong>Deceptive Pricing &am=
+p; Financial Manipulation:</strong></span></span></span></div>=0A=
+=0A=
+<div><span style=3D"color:#000000"><span style=3D"font-size:10px"><span sty=
+le=3D"font-family:Arial,Helvetica,sans-serif">In need of the loan, I contac=
+ted my original car dealership loan coordinators&nbsp;Mr.Saurabh and Mr.Gya=
+nendra, to intervene. They successfully negotiated with Mr. Rahul&rsquo;s t=
+eam to reduce the interest rate from an initial <strong>15.51% to 14%.</str=
+ong></span></span></span></div>=0A=
+=0A=
+<div>&nbsp;</div>=0A=
+=0A=
+<div dir=3D"ltr">=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">However, upon receiving the revised quote, I discovered that Mr.Ra=
+hul and Mr.Prashant had deceptively <strong>inflated the processing fee to =
+2%</strong> (which was initially quoted around 1% to 1.5%). When caught, th=
+ey fabricated a story claiming the initial email quote was a &quot;mistake&=
+quot; and cited a fictitious &quot;policy revision from May 1st.&quot;</spa=
+n></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+</div>=0A=
+=0A=
+<div dir=3D"ltr">=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif"><strong>The Core Issues:</strong></span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:22.8px; margin-right:0"><span style=3D"color:#00000=
+0"><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetic=
+a,sans-serif"><strong>&bull; Refusal of Written Communication:</strong>&nbs=
+p;Throughout this ordeal, both Mr.Rahul and Mr.Prashant consistently refuse=
+d to provide their justifications, the 2% fee rule, or the mandatory insura=
+nce clause in writing. A regulated bank refusing to put its terms on an off=
+icial email is a massive red flag pointing to fraudulent sales targets.</sp=
+an></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:22.8px; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:22.8px; margin-right:0"><span style=3D"color:#00000=
+0"><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetic=
+a,sans-serif"><strong>&bull; Unprofessional Ultimatum:</strong> When I conf=
+ronted Mr. Rahul about this unprofessional behavior, I was bluntly told to =
+&quot;take a loan from another bank.&quot;</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif"><strong>Final Demands &amp; Ultimatum:</strong></span></span></spa=
+n></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">As a long-standing customer whose entire family trusts Axis Bank, =
+I am deeply appalled by this predatory and deceitful behaviour. For your co=
+ntext, my family belongs to a highly respected background of public service=
+ and financial regulation&mdash;including my father Mr. Ramesh Chand, who i=
+s an IFS Officer serves as Additional <strong>Principal Chief Conservator o=
+f Forests (All India Services, 1986 Batch)</strong>, my uncle Mr. Sandeep K=
+umar, who is an IRS Officer serves as a <strong>Principal Chief Commissione=
+r of Income Tax (All India Services, 1989 Batch)</strong>, and my aunt Mrs.=
+ Shraddha Kumar, who is posted with the <strong>Reserve Bank of India (RBI)=
+ in Lucknow.</strong></span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">Given this background, we are acutely aware of consumer rights, fa=
+ir banking practices, and strict RBI guidelines regarding the illegal bundl=
+ing of insurance and deceptive pricing tactics.</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">Before I approach the <strong>Banking Ombudsman (Reserve Bank of I=
+ndia)</strong><strong> </strong>regarding forced insurance bundling, bait-a=
+nd-switch processing fees, and third-party harassment, I require the follow=
+ing from your nodal office:</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0"><span style=3D"color:#000000"=
+><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,=
+sans-serif">1. A formal, written investigation into the conduct of Mr. Rahu=
+l and Mr. Prashant regarding fee manipulation and their failure to address =
+third-party harassment.</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0"><span style=3D"color:#000000"=
+><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,=
+sans-serif">2. A definitive written statement from Axis Bank explaining why=
+ a customer is being forced into a bundled insurance policy against RBI man=
+dates.</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:32px; margin-right:0"><span style=3D"color:#000000"=
+><span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,=
+sans-serif">3. If Axis Bank fails to provide a fair, transparent top-up loa=
+n offer (with the agreed 14% ROI, original 1% processing fee, and insurance=
+ waived) along with an official apology within <strong> 7 business days</st=
+rong><strong>, please treat this letter as my </strong><strong>formal reque=
+st to initiate the closure and withdrawal of all services, savings accounts=
+, and locker facilities held by myself and my family members</strong> with =
+Axis Bank.</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">I expect an acknowledgment of this email and a written response wi=
+thin the stipulated regulatory timeline.</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0">&nbsp;</p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">Sincerely</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">Shikhar Chandra&nbsp;</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">Existing Auto Loan/Savings Account No:&nbsp;912010049138165.</span=
+></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">Contact Number:&nbsp;8800912481.</span></span></span></p>=0A=
+=0A=
+<p style=3D"margin-left:0; margin-right:0"><span style=3D"color:#000000"><s=
+pan style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,san=
+s-serif">Location: Lucknow, UP.</span></span></span></p>=0A=
+=0A=
+<div>&nbsp;</div>=0A=
+</div>=0A=
+=0A=
+<blockquote>=0A=
+<div dir=3D"ltr"><span style=3D"color:#000000"><span style=3D"font-size:10p=
+x"><span style=3D"font-family:Arial,Helvetica,sans-serif"><strong>From:</st=
+rong> Prashant4 Srivastava &lt;552839@axisbank.com&gt;<br />=0A=
+<strong>Date:</strong> 16 April 2026 at 18:13:12 IST<br />=0A=
+<strong>To:</strong> shikharchandra2006@gmail.com<br />=0A=
+<strong>Subject:</strong> <strong>SHIKHAR CHANDRA</strong></span></span></s=
+pan><br />=0A=
+&nbsp;</div>=0A=
+</blockquote>=0A=
+=0A=
+<blockquote>=0A=
+<div dir=3D"ltr"><span style=3D"color:#000000"><span style=3D"font-size:10p=
+x"><span style=3D"font-family:Arial,Helvetica,sans-serif">=EF=BB=BF</span><=
+/span></span>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"color:#000000; font-family:Aptos=
+,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-=
+size:12pt"><span style=3D"color:#000000"><span style=3D"font-size:10px"><sp=
+an style=3D"font-family:Arial,Helvetica,sans-serif">Dear Sir,</span></span>=
+</span></div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"color:#000000; font-family:Aptos=
+,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-=
+size:12pt">&nbsp;</div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"color:#000000; font-family:Aptos=
+,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-=
+size:12pt"><span style=3D"color:#000000"><span style=3D"font-size:10px"><sp=
+an style=3D"font-family:Arial,Helvetica,sans-serif">Pls find details and co=
+nfirm for disbursement&nbsp;</span></span></span></div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"color:#000000; font-family:Aptos=
+,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-=
+size:12pt">&nbsp;</div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"color:#000000; font-family:Calib=
+ri,sans-serif; font-size:11pt"><span style=3D"color:#000000"><span style=3D=
+"font-size:10px"><span style=3D"font-family:Arial,Helvetica,sans-serif">Nam=
+e- Shikar Chandra&nbsp;</span></span></span></div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"direction:ltr"><span style=3D"co=
+lor:#000000"><span style=3D"font-size:10px"><span style=3D"font-family:Aria=
+l,Helvetica,sans-serif">Insurance 8298/-</span></span></span></div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"direction:ltr"><span style=3D"co=
+lor:#000000"><span style=3D"font-size:10px"><span style=3D"font-family:Aria=
+l,Helvetica,sans-serif">loan amount -480000/-</span></span></span></div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"direction:ltr"><span style=3D"co=
+lor:#000000"><span style=3D"font-size:10px"><span style=3D"font-family:Aria=
+l,Helvetica,sans-serif">Total loan amount&nbsp;-488298/-</span></span></spa=
+n></div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"direction:ltr"><span style=3D"co=
+lor:#000000"><span style=3D"font-size:10px"><span style=3D"font-family:Aria=
+l,Helvetica,sans-serif">EMI for 36 months- 17049/-</span></span></span></di=
+v>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"direction:ltr"><span style=3D"co=
+lor:#000000"><span style=3D"font-size:10px"><span style=3D"font-family:Aria=
+l,Helvetica,sans-serif">P f &amp; other charges-7152/-</span></span></span>=
+</div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"direction:ltr"><span style=3D"co=
+lor:#000000"><span style=3D"font-size:10px"><span style=3D"font-family:Aria=
+l,Helvetica,sans-serif">Net diabursement-472848/-</span></span></span></div=
+>=0A=
+=0A=
+<div style=3D"direction:ltr"><span style=3D"color:#000000"><span style=3D"f=
+ont-size:10px"><span style=3D"font-family:Arial,Helvetica,sans-serif">1st E=
+MI due date- 01.05.2025</span></span></span></div>=0A=
+=0A=
+<div style=3D"direction:ltr"><span style=3D"color:#000000"><span style=3D"f=
+ont-size:10px"><span style=3D"font-family:Arial,Helvetica,sans-serif">ROI 1=
+5.51%</span></span></span></div>=0A=
+=0A=
+<div style=3D"direction:ltr">&nbsp;</div>=0A=
+=0A=
+<div style=3D"direction:ltr">&nbsp;</div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"background-color:#ffffff; color:=
+black; direction:ltr; font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontServ=
+ice,Calibri,Helvetica,sans-serif; font-size:12pt; margin-bottom:0; margin-l=
+eft:0; margin-right:0; margin-top:0; text-align:left; text-indent:0px"><spa=
+n style=3D"color:#000000"><span style=3D"font-size:10px"><span style=3D"fon=
+t-family:Arial,Helvetica,sans-serif"><em>Thanks &amp; Regards,</em></span><=
+/span></span></div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"background-color:#ffffff; color:=
+black; font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Hel=
+vetica,sans-serif; font-size:12pt; margin-bottom:0; margin-left:0; margin-r=
+ight:0; margin-top:0; text-align:left; text-indent:0px"><span style=3D"colo=
+r:#000000"><span style=3D"font-size:10px"><span style=3D"font-family:Arial,=
+Helvetica,sans-serif"><strong>Prashant Srivastava</strong></span></span></s=
+pan></div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"background-color:#ffffff; color:=
+black; font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Hel=
+vetica,sans-serif; font-size:12pt; margin-bottom:0; margin-left:0; margin-r=
+ight:0; margin-top:0; text-align:left; text-indent:0px"><span style=3D"colo=
+r:#000000"><span style=3D"font-size:10px"><span style=3D"font-family:Arial,=
+Helvetica,sans-serif"><strong>SM -Auto Loan</strong></span></span></span></=
+div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"background-color:#ffffff; color:=
+black; font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Hel=
+vetica,sans-serif; font-size:12pt; margin-bottom:0; margin-left:0; margin-r=
+ight:0; margin-top:0; text-align:left; text-indent:0px"><span style=3D"colo=
+r:#000000"><span style=3D"font-size:10px"><span style=3D"font-family:Arial,=
+Helvetica,sans-serif"><strong>Lucknow</strong></span></span></span></div>=
+=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"background-color:#ffffff; color:=
+black; font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Hel=
+vetica,sans-serif; font-size:12pt; margin-bottom:0; margin-left:0; margin-r=
+ight:0; margin-top:0; text-align:left; text-indent:0px"><span style=3D"colo=
+r:#000000"><span style=3D"font-size:10px"><span style=3D"font-family:Arial,=
+Helvetica,sans-serif"><strong>9838966904&nbsp;</strong></span></span></span=
+></div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"background-color:#ffffff; color:=
+black; font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Hel=
+vetica,sans-serif; font-size:12pt; margin-bottom:0; margin-left:0; margin-r=
+ight:0; margin-top:0; text-align:left; text-indent:0px"><span style=3D"colo=
+r:#000000"><span style=3D"font-size:10px"><span style=3D"font-family:Arial,=
+Helvetica,sans-serif"><strong>AXIS BANK LTD</strong></span></span></span></=
+div>=0A=
+=0A=
+<div class=3D"x_x_elementToProof" style=3D"background-color:#ffffff; color:=
+black; font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Hel=
+vetica,sans-serif; font-size:16px; margin-bottom:0; margin-left:0; margin-r=
+ight:0; margin-top:0; text-align:left; text-indent:0px"><span style=3D"colo=
+r:#000000"><span style=3D"font-size:10px"><span style=3D"font-family:Arial,=
+Helvetica,sans-serif"><span style=3D"background-color:white"><strong><em>E =
+Mail- Prashant4.srivastava@axisbank.com</em></strong></span></span></span><=
+/span></div>=0A=
+=0A=
+<div style=3D"direction:ltr">&nbsp;</div>=0A=
+<span style=3D"color:#000000"><span style=3D"font-size:10px"><span style=3D=
+"font-family:Arial,Helvetica,sans-serif">Disclaimer: &quot;Information cont=
+ained and transmitted by this E-MAIL including any attachment is proprietar=
+y to Axis Bank Ltd and is intended solely for the addressee/s, and may cont=
+ain information that is privileged, confidential or exempt from disclosure =
+under applicable law. Access to this e-mail and/or to the attachment by any=
+one else is unauthorized. If this is a forwarded message, the content and t=
+he views expressed in this E-MAIL may not reflect those of the Bank. If you=
+ are not the intended recipient, an agent of the intended recipient or a pe=
+rson responsible for delivering the information to the named recipient, you=
+ are notified that any use, distribution, transmission, printing, copying o=
+r dissemination of this information in any way or in any manner is strictly=
+ prohibited. If you are not the intended recipient of this mail kindly dele=
+te from your system and inform the sender. There is no guarantee that the i=
+ntegrity of this communication has been maintained and nor is this communic=
+ation free of viruses, interceptions or interference.&quot; Disclaimer: &qu=
+ot;Information contained and transmitted by this E-MAIL including any attac=
+hment is proprietary to Axis Bank Ltd and is intended solely for the addres=
+see/s, and may contain information that is privileged, confidential or exem=
+pt from disclosure under applicable law. Access to this e-mail and/or to th=
+e attachment by anyone else is unauthorized. If this is a forwarded message=
+, the content and the views expressed in this E-MAIL may not reflect those =
+of the Bank. If you are not the intended recipient, an agent of the intende=
+d recipient or a person responsible for delivering the information to the n=
+amed recipient, you are notified that any use, distribution, transmission, =
+printing, copying or dissemination of this information in any way or in any=
+ manner is strictly prohibited. If you are not the intended recipient of th=
+is mail kindly delete from your system and inform the sender. There is no g=
+uarantee that the integrity of this communication has been maintained and n=
+or is this communication free of viruses, interceptions or interference.&qu=
+ot;</span></span></span></div>=0A=
+</blockquote>=0A=
+</div>=0A=
+<span style=3D"font-size:10px"><span style=3D"font-family:Arial,Helvetica,s=
+ans-serif"><span style=3D"color:#000000">Click </span><a href=3D"http://del=
+ivery.axis.bank.in/VBSDWLFIO?id=3D8524=3DehpWUlRbUVQEHwADBlZQVwNSAFEHVAMABg=
+1VBgYJUQAOBVdaXVZXB1YADVFTU1cMAVFNFQ4IWQ1WRwVaV1ZTQlhUVlJSIwMLUQpZHVRdXElTU=
+QZfUFQCVAEGVAQECwADDhoOFhATXkkfB1BfXkRURxtIUB4PEhwHVlsNHF9WGGZ7NSI1KCUtKQ8K=
+UU9BAQ=3D=3D&fl=3DURISEhdZS0lZDVEDBhxCVAQDXQ8ICkFLR0cJRlNbQ1lWCEgNERcICV8IG=
+1BYXx4=3D&ext=3DdXJsPWh0dHAlM0ElMkYlMkZkZWxpdmVyeS5heGlzLmJhbmsuaW4lMkZWQlN=
+EV0xGSU8lM0ZpZCUzRDg1MjQlM0RlaHBXVWxSYlVWUUVIMVlBVkFSU0F3ZFdWRkJlQWxGY1ZRWl=
+VWbElKVkZSZlhsSlJWMVlHVjFRR1ZGY0VBQUlNQUZGTkZRNElXUTFXUndWYVYxWlRRbGhVVmxKU=
+0l3TUxVUXBaSFZSZFhFbFRVUVpmVWxZRlZnRUdVUUVCREE0RkNSb09GaEFUWGtrZkIxQmZYa1JV=
+Unh0SVVCNFBFaHdIVmxzTkhGOVdHR1o3TlNJMUtDVXRLUThLVVU5QkFRJTNEJTNEJTI2ZmwlM0R=
+VUklTRWhkWlMwbFpEVkVEQmh4Q1ZBUURYUThJQ2tGTFIwY0pSbE5iUTFsV0NFZ05FUmNJQ1Y4SU=
+cxQllYeDQlM0QlMjZleHQlM0RkWEpzUFdoMGRIQWxNMEVsTWtZbE1rWmtaV3hwZG1WeWVTNWhlR=
+2x6TG1KaGJtc3VhVzRsTWtaV1FsTkVWMHhHU1U4bE0wWnBaQ1V6UkRnMU1qUWxNMFJpUW5CWFZX=
+eFNZbFZXVVVWSWVGVlVSbmhKVWtaVlNrZEZWVnBIVVZKS1JrWjRWa2RGYUZsWlJuaEJXbEpyV2t=
+OU1JVNUZVbWhDUkVaU1RWaEZhRVZXVVd4YVRrWlJORWxYVVRGWFVuZFdZVll4V2xSUmJHaFZWbX=
+hLVTBsM1RVeFZVWEJhU0ZaU1pGaEZiRlJWVVZwbFdERlJTMWhCUlVoWVoyTkVRVUZOUkVOb2IwO=
+UdhRUZVV0d0clprSXhRbVpZYTFKVlVuaDBTVlZDTkZCRmFIZElWbXh6VGtoR09WZEhSMW8zVGxO=
+Sk1VdERWWFJMVVRoTFZWVTVRa0ZSSlRORUpUTkVKbUZ0Y0R0a1lYUmhQVEExSlRkRE1ESWxOME5=
+3Ym04bE5EQmhlR2x6TG1KaGJtc3VhVzRsTjBNd09UUXhaV1kzWkRVNU5XRTBPRFF4WXpVNVlqQT=
+RaR1ZpTkdKa09UUmhZaVUzUXpKa05UTTRaVFkwTXpaak56UXhZbU00WWpka05HUTRNRFE1TlRab=
+E9UVTNKVGRETUNVM1F6QWxOME0yTXpreE5EWTVNak01TnpFM01ERTFPVEVsTjBOVmJtdHViM2R1=
+SlRkRFZGZEdjR0pIV25OaU0yUTRaWGxLUm1KWVFqQmxWVEZvWTBkcmFVOXVVbmxrVjFWelNXeFp=
+hVTlwU1hkTWFrRjFUVVJCZDAxRFNYTkpiRUZwVDJsS1dHRlhOSHBOYVVselNXdEdUMGxxYjJsVV=
+YwWndZa05KYzBsc1pGVkphbTk1WmxFbE0wUWxNMFFsTjBNd0pUZERKVGRESlRkREptRnRjRHR6W=
+kdGMFlUMXRTRFJJY1V0aE5USmpNamRHYnpBbE1rWXdSM2QzWjJGak1HUlpkV1lsTWtacVdFNVBU=
+VWh4UjJsb09WTm1PQ1V6UkNaaGJYQTdjbVZ6WlhKMlpXUTlNQSUzRCUzRCZhbXA7ZGF0YT0wNSU=
+3QzAyJTdDcG5vJTQwYXhpcy5iYW5rLmluJTdDNTNkNzA0YThjNWI1NGQ3MTk3NTAwOGRlYjhjYz=
+I0OGUlN0MyZDUzOGU2NDM2Yzc0MWJjOGI3ZDRkODA0OTU2ZTk1NyU3QzAlN0MwJTdDNjM5MTUxM=
+zg3MjUxNzM0MjY2JTdDVW5rbm93biU3Q1RXRnBiR1pzYjNkOGV5SkZiWEIwZVUxaGNHa2lPblJ5=
+ZFdVc0lsWWlPaUl3TGpBdU1EQXdNQ0lzSWxBaU9pSlhhVzR6TWlJc0lrRk9Jam9pVFdGcGJDSXN=
+JbGRVSWpveWZRJTNEJTNEJTdDMCU3QyU3QyU3QyZhbXA7c2RhdGE9T1FiTHRtakR0UUFPVXpRdG=
+F6bjhUeSUyRjByZGtXVmRWZ08yZ1RVcjRvU3JvJTNEJmFtcDtyZXNlcnZlZD0w"><span style=
+=3D"color:#000000">here</span></a><span style=3D"color:#000000"> to unsubsc=
+ribe<img src=3D"http://delivery.axis.bank.in/VBSDWLFIO?id=3D8524=3DdhpWUlRb=
+UVQEHxUTFxIRFUJGEUZGQRJFFxVGEhYYFxAZRkZCRENERhBDFRMXEhEVQlZNFQ4IWQ1WRwVaV1Z=
+TQlhUVlJSIwMLUQpZHVRdXElTUQZeX1QKXAEHXgcDAAMDChoOFhATXkkfB1BfXkRURxtIUB4PEh=
+wHVlsNHF9WGGZ7NSI1KCUtKQ8KUU9BAQ=3D=3D" /></span></span></span></div>=0A=
+</blockquote>=0A=
+</div>=0A=
+Click <a href=3D"http://delivery.axis.bank.in/VBSDWLFIO?id=3D8524=3DehpWUlR=
+bUVQEHwYGBFcGBwBQV14EWQFRUgBXAlVaBFIOX1BaUVJWUgAFBlFUAQkFVwdNFQ4IWQ1WRwVaV1=
+ZTQlhUVlJSIwMLUQpZHVRdXElTUQZfUFQCVAEGVAQECwADDhoOFhATXkkfB1BfXkRURxtIUB4PE=
+hwHVlsNHF9WGGZ7NSI1KCUtKQ8KUU9BAQ=3D=3D&fl=3DURISEhdZS0lZDVEDBhxCVAQDXQ8ICk=
+FLR0cJRlNbQ1lWCEgNERcICV8IG1BYXx4=3D&ext=3DdXJsPWh0dHAlM0ElMkYlMkZkZWxpdmVy=
+eS5heGlzLmJhbmsuaW4lMkZWQlNEV0xGSU8lM0ZpZCUzRDg1MjQlM0RiQnBXVWxSYlVWUUVIeFV=
+URnhJUkZVSkdFVVpHUVJKRkZ4VkdFaFlZRnhBWlJrWkNSRU5FUmhCREZSTVhFaEVWUWxaTkZRNE=
+lXUTFXUndWYVYxWlRRbGhVVmxKU0l3TUxVUXBaSFZSZFhFbFRVUVpmVWxZRlZnRUdVUUVCREE0R=
+kNSb09GaEFUWGtrZkIxQmZYa1JVUnh0SVVCNFBFaHdIVmxzTkhGOVdHR1o3TlNJMUtDVXRLUThL=
+VVU5QkFRJTNEJTNEJmFtcDtkYXRhPTA1JTdDMDIlN0Nwbm8lNDBheGlzLmJhbmsuaW4lN0M1M2Q=
+3MDRhOGM1YjU0ZDcxOTc1MDA4ZGViOGNjMjQ4ZSU3QzJkNTM4ZTY0MzZjNzQxYmM4YjdkNGQ4MD=
+Q5NTZlOTU3JTdDMCU3QzAlN0M2MzkxNTEzODcyNTE3NzM3MDQlN0NVbmtub3duJTdDVFdGcGJHW=
+nNiM2Q4ZXlKRmJYQjBlVTFoY0draU9uUnlkV1VzSWxZaU9pSXdMakF1TURBd01DSXNJbEFpT2lK=
+WGFXNHpNaUlzSWtGT0lqb2lUV0ZwYkNJc0lsZFVJam95ZlElM0QlM0QlN0MwJTdDJTdDJTdDJmF=
+tcDtzZGF0YT05MXhETHVWS1hKWFR0SXRnYjNRaHk0U0lIWWN2dThSWCUyRkV2SlZGSGt5bXclM0=
+QmYW1wO3Jlc2VydmVkPTA=3D"> here</a> to unsubscribe<img src=3D"http://delive=
+ry.axis.bank.in/VBSDWLFIO?id=3D8524=3DdhpWUlRbUVQEHxUTFxIRFUJGEUZGQRJFFxVGE=
+hYYFxAZRkZCRENERhBDFRMXEhEVQlZNFQ4IWQ1WRwVaV1ZTQlhUVlJSIwMLUQpZHVRdXElTUQZf=
+UlYFVgEGUQEBDA4FCRoOFhATXkkfB1BfXkRURxtIUB4PEhwHVlsNHF9WGGZ7NSI1KCUtKQ8KUU9=
+BAQ=3D=3D" /></div>=0A=
+</blockquote>=0A=
+</div>=0A=
+=0A=
+Click <a href=3D"http://delivery.axis.bank.in/VBSDWLFIO?id=3D8524=3DbBpWUlR=
+bUVQEHxUTFxIRFUJGEUZGQRJFFxVGEhYYFxAZRkZCRENERhBDFRMXEhEVQlZNFQ4IWQ1WRwVaV1=
+ZTQlhUVlJSIwMLUQpZHVRdXElTUQZfUFQCVAEGVAQECwADDhoOFhATXkkfB1BfXkRURxtIUB4PE=
+hwHVlsNHF9WGGZ7NSI1KCUtKQ8KUU9BAQ=3D=3D">here</a> to unsubscribe<img src=3D=
+'http://delivery.axis.bank.in/VBSDWLFIO?id=3D8524=3DdhpWUlRbUVQEHxUTFxIRFUJ=
+GEUZGQRJFFxVGEhYYFxAZRkZCRENERhBDFRMXEhEVQlZNFQ4IWQ1WRwVaV1ZTQlhUVlJSIwMLUQ=
+pZHVRdXElTUQZfUFQCVAEGVAQECwADDhoOFhATXkkfB1BfXkRURxtIUB4PEhwHVlsNHF9WGGZ7N=
+SI1KCUtKQ8KUU9BAQ=3D=3D' />=
+
+
+--_=aspNetEmail=_3dfcc589d0904690b5365af699141f13--
+

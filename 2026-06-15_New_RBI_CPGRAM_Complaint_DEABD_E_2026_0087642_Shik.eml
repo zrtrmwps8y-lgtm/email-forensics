@@ -1,0 +1,195 @@
+Delivered-To: shikharchandra2006@gmail.com
+Received: by 2002:a98:da0f:0:b0:26c:7fda:16aa with SMTP id u15csp1298818eik;
+        Mon, 15 Jun 2026 05:35:12 -0700 (PDT)
+X-Received: by 2002:a17:902:d4cd:b0:2c2:245a:3368 with SMTP id d9443c01a7336-2c410fbb052mr163171695ad.14.1781526912451;
+        Mon, 15 Jun 2026 05:35:12 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1781526912; cv=none;
+        d=google.com; s=arc-20240605;
+        b=OcuVnTeSAfpcbnSrYR58IKvUArNymPIUk7o2Xa1noF6vxDpM6AyH/gnmkIGxVTp+5/
+         1oiiaR7Qjfr7AxtTBnl8ZXfI0fGblD9qohcSb82G6J2atWBJ0QKcbfzHmhQ/6ch3mf33
+         ZaWE41vVmFi40noLfCEVeEqmAaVZrKHWRnZbbQ6iJtRjgYQ4MJIAz0TNFOao7V99H42Y
+         z9plFJKDvYgUVdIOUy/zQtTYKjIGt6nwhxP+ylnqTPy6dbQzcoZXF1kKX4ekSENnYjng
+         VI5XwR2xCKPs+cQlvJrWwKN6VCqFxKjjYNN5JI3KZGx2pDuWLMxR7/ovYuzzvxJbm/QW
+         Yasg==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=feedback-id:list-unsubscribe-post:list-unsubscribe:message-id
+         :mime-version:subject:date:reply-to:to:from:dkim-signature
+         :dkim-signature;
+        bh=QijxVuX0oVRpCuRng/eTLaR4kwN+jZWgMfptG2DU6fc=;
+        fh=DYg6fZbHNvn/sAKIfYjMwLUt3+pGqo/gD2rQ5gkaA1o=;
+        b=Hn0ab5PiQ5C0mKfKq/VdWejLsTn+DISn4vFG/77PSGXFq+xf5pijW8S0R4JDUK+E0v
+         rY5bW2qiWMdmshgotaQemai+RQodAhNtJYv6LCt2/mQ5qtAZRzs4xn3Ms5WKGGdkIQCg
+         WyegJEdWlBHS4Rpd2YZKqA56TSF7Crl9zckm4Czegl3cHY3Is4z3aJ9qSKw1BGxhv8i6
+         DX4V36xwRp08pgAJVZOz3QJH3gZnqtXZRiwBZAx5EEfFVgB0RgiiwiMiC1TIsXFeszPD
+         vXQQjojhr6cACzuJ6U4cKw0OTNxL8uGYANY1OGwMnYgsKCEXYM6tPJq9KkBYNGVfPmEl
+         6LYw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@axis.bank.in header.s=nc2048 header.b=JYXbGrsm;
+       dkim=pass header.i=@env.etransmail.com header.s=fnc header.b=NDq24PeF;
+       spf=pass (google.com: domain of 17814645641856640-8524-1-gmail.com@delivery.axis.bank.in designates 175.158.74.94 as permitted sender) smtp.mailfrom=17814645641856640-8524-1-gmail.com@delivery.axis.bank.in;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=axis.bank.in
+Return-Path: <17814645641856640-8524-1-gmail.com@delivery.axis.bank.in>
+Received: from mail-74-94-dc.etransmail.com (mail-74-94-dc.etransmail.com. [175.158.74.94])
+        by mx.google.com with ESMTPS id 41be03b00d2f7-c8661c53ff1si18241753a12.11.2026.06.15.05.35.12
+        for <shikharchandra2006@gmail.com>
+        (version=TLS1_3 cipher=TLS_AES_256_GCM_SHA384 bits=256/256);
+        Mon, 15 Jun 2026 05:35:12 -0700 (PDT)
+Received-SPF: pass (google.com: domain of 17814645641856640-8524-1-gmail.com@delivery.axis.bank.in designates 175.158.74.94 as permitted sender) client-ip=175.158.74.94;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@axis.bank.in header.s=nc2048 header.b=JYXbGrsm;
+       dkim=pass header.i=@env.etransmail.com header.s=fnc header.b=NDq24PeF;
+       spf=pass (google.com: domain of 17814645641856640-8524-1-gmail.com@delivery.axis.bank.in designates 175.158.74.94 as permitted sender) smtp.mailfrom=17814645641856640-8524-1-gmail.com@delivery.axis.bank.in;
+       dmarc=pass (p=REJECT sp=REJECT dis=NONE) header.from=axis.bank.in
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=axis.bank.in; s=nc2048;
+	h=feedback-id:list-unsubscribe-post:list-unsubscribe:message-id:content-type:
+	 mime-version:subject:reply-to:to:from:from:to:subject;
+	bh=QijxVuX0oVRpCuRng/eTLaR4kwN+jZWgMfptG2DU6fc=;
+	b=JYXbGrsmWN1nXsxMcByqPCR4NKci5KpCfyJVmcZ4jhmf6bnjwoWcptzAZ6tfQ94vGUSMg/pvLrmIt
+	 j1EYvJn90cq67QELG3sXpewmjVN5YO4l/O2b28D+N+PtkNjVfu+IHBT5hkY+rTFZPUPzz7anSXW6Ig
+	 gE765Ix3l+ok7bwDCDAT2mRy/1UDHxZ1V7Au55WD1etvD0p8oRukPqQ0/lrY4fNNoaNCtldTbe8wdv
+	 YeZq5WfseQ+fHlGL+Y/6hjQsLshidwXeYAGlM1hNe6meKSdzGKIQd01GBGy5/LiWzoRf1aiBvr1JRj
+	 1Ys1GhGhVtJL5RIijcaGNesgoUVb+Ww==
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=env.etransmail.com; s=fnc;
+	h=feedback-id:list-unsubscribe-post:list-unsubscribe:message-id:content-type:
+	 mime-version:subject:reply-to:to:from:from:to:subject;
+	bh=QijxVuX0oVRpCuRng/eTLaR4kwN+jZWgMfptG2DU6fc=;
+	b=NDq24PeFH3OCBknx5TI2uWvE8y4P06WMcRphziEPAZC37sao+/TveTp2AxX1IroPoK5Ekcsbjf70x
+	 FwXxlDqtdRgLwr4Bfs4JlBM2NpwdyeYSTd6AzLDMfZPNOedJHYI5D+Ml6L9pOy6iHyz1wqKsivlHkS
+	 TzBxylvMySKd0/14=
+From: "PNO" <pno@axis.bank.in>
+To: "SHIKHARCHANDRA2006@GMAIL.COM" <SHIKHARCHANDRA2006@GMAIL.COM>
+Reply-To: pno@axis.bank.in
+Date: Mon, 15 Jun 2026 18:05:11 +0530
+Subject: New RBI CPGRAM Complaint DEABD/E/2026/0087642 Shikhar Chandra 
+ (CaseId : 260611202904)
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+	boundary="_=aspNetEmail=_5a53be8b2ff34b0fa3151d809efc87d6"
+Message-ID: <VBINCRMNXPRAP122abebb55218c4477adb6e44f36f0d619@VBINCRMNXPRAP12>
+X-InjTime: 1781526911
+List-Unsubscribe: <https://unsub-api.netcorecloud.net/YHNMJN?id=8524=bBpWUlRbUVQEHxUTFxIRFUJGEUZGQRJFFxVGEhYYFxAZRkZCRENERhBDFRMXEhEVQlZNFQ4IWQ1WRwVaV1ZTQlhUVlJSIwMLUQpZHVRdXElTUQlXUlcGUAEBVwoDDgEECRoOFhATF1wfTEBdREdTGAMWWEgIBEYGWEcDUVpXQlQXCAMWSzosKH0pewxeVk1DUQ==>, <mailto:17814645641856640-8524-fncunsub@usub.etransmail.com?subject=Unsubscribe>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+Feedback-ID: ODUyNDoyMDI2MDYxNV8xODo=:pepipostE
+X-FNCID: 8524-17814645641856640-0
+X-Mta-Source: axisbank_8524
+X-Traffic-Type: 8524-2
+X-Mailer: NetcoreCloud Mailer
+
+--_=aspNetEmail=_5a53be8b2ff34b0fa3151d809efc87d6
+Content-Type: text/plain;
+	charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Mr=2E Shikhar Chandra,=0D=0A=0D=0A Thank you for writing to Axis Ban=
+k=2E=0D=0A=0D=0A This is with reference to your complaint raised at CP Gr=
+am (Centralised Public Grievance Redress and Monitoring System) Portal=2E=
+=0D=0A=0D=0A The reference number for the interaction are DEABD/E/2026/00=
+87642 and 260611202904 (with the Bank)=2E=0D=0A=0D=0A Please accept our s=
+incere apology for the inconvenience caused to you=2E=0D=0A=0D=0A We appr=
+eciate your patronage and endeavour to make your banking relationship wit=
+h us as comfortable as possible=2E=0D=0A=0D=0A We hope this message finds=
+ you well=2E=0D=0A=0D=0A We would like to inform you that we have verifie=
+d and found that there is a interaction ID N202627011012193 and service r=
+equest number 260613286012 has already been raised in our records and it =
+is under process=2E Hence, we request you to allow some time so that our =
+team who are actively working on your concern will update you directly vi=
+de the mentioned pending service request number=2E=0D=0A=0D=0A We thank y=
+ou for banking with us and look forward to your continued patronage=2E=0D=
+=0A=0D=0A Note:- Interactions are tracked via the Service Request number=2E=
+ We request you not to change the subject line in future correspondence=2E=
+=0D=0A=0D=0A We assure you the best of our services=2E=0D=0A=0D=0A You ca=
+n check the status of your Service Request 24x7 instantly at=0D=0A https:=
+//sparsh=2Eaxis=2Ebank=2Ein/myrequests/form-login=0D=0A  =0D=0A For suppo=
+rt, use the below link:=0D=0A https://application=2Eaxis=2Ebank=2Ein/webf=
+orms/axis-support/index=2Easpx=0D=0A=0D=0A Warm Regards,=0D=0A=0D=0A Afro=
+ze Khatri (Regulatory Desk)=0D=0A Team Axis Bank=0D=0A Dil Se Open=0D=0A=0D=
+=0A Kindly refer the below link for Axis Support:=0D=0A https://applicati=
+on=2Eaxisbank=2Eco=2Ein/webforms/axis-support/index=2Easpx=0D=0A=0D=0A Ax=
+is bank will not ask for your CVV, OTP, PIN, Card Number, Passwords, etc=2E=
+ Do not share these details with anyone=2E=0D=0A=0D=0A Report any financi=
+al or cyber related crimes immediately to Ministry of Home Affairs (MHA) =
+=E2=80=93 National Cyber Crime Reporting Portal via their toll-free helpl=
+ine number =E2=80=981930=E2=80=99 or website =E2=80=93 https://cybercrime=
+=2Egov=2Ein
+
+--_=aspNetEmail=_5a53be8b2ff34b0fa3151d809efc87d6
+Content-Type: text/html;
+	charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<style type=3D"text/css">body, p, table, td, table td, span, th, table th, =
+a, a:link, a:visited, a:hover, div, span, li, ul, ul li, label, input{	font=
+-weight: normal;	font-size: 12px;	font-family: Verdana, Arial, Helvetica, s=
+ans-serif;	}</style><span style=3D"font-size:10px"><span style=3D"font-fami=
+ly:Arial,Helvetica,sans-serif">Dear Mr. Shikhar Chandra,<br />=0A=
+<br />=0A=
+Thank you for writing to Axis Bank.<br />=0A=
+<br />=0A=
+This is with reference to your complaint raised at CP Gram (Centralised Pub=
+lic Grievance Redress and Monitoring System) Portal.<br />=0A=
+<br />=0A=
+The reference number for the interaction are DEABD/E/2026/0087642 and 26061=
+1202904 (with the Bank).<br />=0A=
+<br />=0A=
+Please accept our sincere apology for the inconvenience caused to you.<br /=
+>=0A=
+<br />=0A=
+We appreciate your patronage and endeavour to make your banking relationshi=
+p with us as comfortable as possible.<br />=0A=
+<br />=0A=
+We hope this message finds you well.<br />=0A=
+<br />=0A=
+We would like to inform you that we have verified and found that there is a=
+ interaction ID N202627011012193 and service request number 260613286012 ha=
+s already been raised in our records and it is under process. Hence, we req=
+uest you to allow some time so that our team who are actively working on yo=
+ur concern will update you directly vide the mentioned pending service requ=
+est number.<br />=0A=
+<br />=0A=
+We thank you for banking with us and look forward to your continued patrona=
+ge.<br />=0A=
+<br />=0A=
+Note:- Interactions are tracked via the Service Request number. We request =
+you not to change the subject line in future correspondence.<br />=0A=
+<br />=0A=
+We assure you the best of our services.<br />=0A=
+<br />=0A=
+You can check the status of your Service Request 24x7 instantly at<br />=0A=
+https://sparsh.axis.bank.in/myrequests/form-login<br />=0A=
+&nbsp;<br />=0A=
+For support, use the below link:<br />=0A=
+https://application.axis.bank.in/webforms/axis-support/index.aspx<br />=0A=
+<br />=0A=
+Warm Regards,<br />=0A=
+<br />=0A=
+Afroze Khatri (Regulatory Desk)<br />=0A=
+Team Axis Bank<br />=0A=
+Dil Se Open<br />=0A=
+<br />=0A=
+Kindly refer the below link for Axis Support:<br />=0A=
+https://application.axisbank.co.in/webforms/axis-support/index.aspx<br />=
+=0A=
+<br />=0A=
+Axis bank will not ask for your CVV, OTP, PIN, Card Number, Passwords, etc.=
+ Do not share these details with anyone.<br />=0A=
+<br />=0A=
+Report any financial or cyber related crimes immediately to Ministry of Hom=
+e Affairs (MHA) &ndash; National Cyber Crime Reporting Portal via their tol=
+l-free helpline number &lsquo;1930&rsquo; or website &ndash;&nbsp;https://c=
+ybercrime.gov.in</span></span>=0A=
+=0A=
+Click <a href=3D"http://delivery.axis.bank.in/VBSDWLFIO?id=3D8524=3DbBpWUlR=
+bUVQEHxUTFxIRFUJGEUZGQRJFFxVGEhYYFxAZRkZCRENERhBDFRMXEhEVQlZNFQ4IWQ1WRwVaV1=
+ZTQlhUVlJSIwMLUQpZHVRdXElTUQlXUlcGUAEBVwoDDgEECRoOFhATXkkfB1BfXkRURxtIUB4PE=
+hwHVlsNHF9WGGZ7NSI1KCUtKQ8KUU9BAQ=3D=3D">here</a> to unsubscribe<img src=3D=
+'http://delivery.axis.bank.in/VBSDWLFIO?id=3D8524=3DdhpWUlRbUVQEHxUTFxIRFUJ=
+GEUZGQRJFFxVGEhYYFxAZRkZCRENERhBDFRMXEhEVQlZNFQ4IWQ1WRwVaV1ZTQlhUVlJSIwMLUQ=
+pZHVRdXElTUQlXUlcGUAEBVwoDDgEECRoOFhATXkkfB1BfXkRURxtIUB4PEhwHVlsNHF9WGGZ7N=
+SI1KCUtKQ8KUU9BAQ=3D=3D' />=
+
+
+--_=aspNetEmail=_5a53be8b2ff34b0fa3151d809efc87d6--
+
